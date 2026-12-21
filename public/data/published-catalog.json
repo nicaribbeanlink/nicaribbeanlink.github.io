@@ -1,1 +1,1998 @@
-
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.17.6",
+  "publishedAt": "2026-12-17T23:36:00Z",
+  "featureAvailability": {
+    "hotelsEnabled": false,
+    "foodEnabled": false
+  },
+  "corridors": [
+    {
+      "id": "bf-ci",
+      "mode": "sea",
+      "subType_en": "Open Ocean Ferry",
+      "subType_es": "Ferry Marítimo",
+      "towns": [
+        "Bluefields",
+        "Corn Islands"
+      ],
+      "title_en": "Bluefields ↔ Big Corn Island",
+      "title_es": "Bluefields ↔ Big Corn Island",
+      "duration": "5h – 6h",
+      "startingUsd": 8,
+      "startingNio": 295,
+      "pier_en": "Muelle Municipal de Bluefields (EPN)",
+      "pier_es": "Muelle Municipal de Bluefields (EPN)",
+      "advisory_en": "70 km open Caribbean Sea crossing. Buy tickets 1 day early at EPN; weather/swells may delay departures.",
+      "advisory_es": "Cruce de 70 km en mar abierto. Compra tu boleto 1 día antes en EPN; el oleaje puede atrasar salidas.",
+      "imageUrl": "/images/transport/ferry-corn-island.jpg"
+    },
+    {
+      "id": "bc-lc",
+      "mode": "sea",
+      "subType_en": "Island Panga",
+      "subType_es": "Panga Isleña",
+      "towns": [
+        "Corn Islands"
+      ],
+      "title_en": "Big Corn ↔ Little Corn Island",
+      "title_es": "Big Corn ↔ Little Corn Island",
+      "duration": "25 – 30m",
+      "startingUsd": 10,
+      "startingNio": 366,
+      "pier_en": "Big Corn Municipal Dock ↔ Little Corn Pier",
+      "pier_es": "Muelle Municipal Big Corn ↔ Muelle Little Corn",
+      "advisory_en": "Open ocean motorboat. Bring waterproof dry bags for phones & backpacks—expect sea spray.",
+      "advisory_es": "Panga abierta en mar caribeño. Lleva bolsas impermeables para celulares y mochilas por la brisa.",
+      "imageUrl": "/images/transport/panga-little-corn.jpg"
+    },
+    {
+      "id": "bf-pl",
+      "mode": "sea",
+      "subType_en": "Lagoon Panga",
+      "subType_es": "Panga de Laguna",
+      "towns": [
+        "Bluefields",
+        "Pearl Lagoon"
+      ],
+      "title_en": "Bluefields ↔ Pearl Lagoon",
+      "title_es": "Bluefields ↔ Laguna de Perlas",
+      "duration": "1h – 1h 30m",
+      "startingUsd": 6,
+      "startingNio": 220,
+      "pier_en": "Muelle Municipal de Bluefields",
+      "pier_es": "Muelle Municipal de Bluefields",
+      "advisory_en": "Daily collective pangas often stop briefly at Kukra Hill & Haulover. Arrive 30–45 min before departure.",
+      "advisory_es": "Pangas colectivas diarias con paradas breves en Kukra Hill y Haulover. Llega 30–45 min antes.",
+      "imageUrl": "/images/transport/pier-bluefields-lagoon.jpg"
+    },
+    {
+      "id": "bf-er",
+      "mode": "sea",
+      "subType_en": "River Fast Boat & Ferry",
+      "subType_es": "Panga Fluvial y Barco",
+      "towns": [
+        "Bluefields",
+        "El Rama"
+      ],
+      "title_en": "Bluefields ↔ El Rama (Río Escondido)",
+      "title_es": "Bluefields ↔ El Rama (Río Escondido)",
+      "duration": "1h 30m – 2h",
+      "startingUsd": 5,
+      "startingNio": 185,
+      "pier_en": "Muelle Municipal Bluefields ↔ Muelle El Rama",
+      "pier_es": "Muelle Municipal Bluefields ↔ Muelle El Rama",
+      "advisory_en": "Scenic rainforest river route. Morning pangas synchronize with Managua buses (~C$ 5 dock fee).",
+      "advisory_es": "Ruta fluvial por el Río Escondido. Las pangas matutinas conectan con buses a Managua (~C$ 5 muelle).",
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "bf-eb",
+      "mode": "sea",
+      "subType_en": "Bay Shuttle",
+      "subType_es": "Cruce de Bahía",
+      "towns": [
+        "Bluefields"
+      ],
+      "title_en": "Bluefields ↔ El Bluff Peninsula",
+      "title_es": "Bluefields ↔ Península de El Bluff",
+      "duration": "15 – 20m",
+      "startingUsd": 1.5,
+      "startingNio": 55,
+      "pier_en": "Muelle Municipal de Bluefields",
+      "pier_es": "Muelle Municipal de Bluefields",
+      "advisory_en": "Frequent bay pangas run throughout the day (6:00 AM – 5:30 PM) departing as soon as seats fill.",
+      "advisory_es": "Pangas frecuentes todo el día (6:00 AM – 5:30 PM); zarpan apenas se completa el cupo.",
+      "imageUrl": "/images/transport/pier-bluefields-lagoon.jpg"
+    },
+    {
+      "id": "bf-kh",
+      "mode": "sea",
+      "subType_en": "Coastal Panga",
+      "subType_es": "Panga Costera",
+      "towns": [
+        "Bluefields",
+        "Pearl Lagoon"
+      ],
+      "title_en": "Bluefields ↔ Kukra Hill",
+      "title_es": "Bluefields ↔ Kukra Hill",
+      "duration": "1h",
+      "startingUsd": 5,
+      "startingNio": 185,
+      "pier_en": "Muelle Municipal de Bluefields",
+      "pier_es": "Muelle Municipal de Bluefields",
+      "advisory_en": "Direct water link to Kukra Hill via Bluefields Bay; connects onward to Pearl Lagoon by microbus.",
+      "advisory_es": "Enlace acuático directo a Kukra Hill por la bahía; conecta por microbús hacia Laguna de Perlas.",
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "region-drg",
+      "mode": "sea",
+      "isRegionalGroup": true,
+      "subRouteIds": [
+        "drg-bf-kw",
+        "drg-kw-bf",
+        "drg-kw-le",
+        "drg-le-kw"
+      ],
+      "subType_en": "Regional River & Coastal Network",
+      "subType_es": "Red Fluvial y Costera Regional",
+      "towns": [
+        "Bluefields",
+        "Desembocadura (DRG)"
+      ],
+      "title_en": "Desembocadura de Río Grande (DRG)",
+      "title_es": "Desembocadura de Río Grande (DRG)",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "Karawala (Municipal Seat) • La Esperanza",
+      "pier_es": "Karawala (Cabecera Municipal) • La Esperanza",
+      "advisory_en": "Municipality at the mouth of the Río Grande de Matagalpa (Miskito, Ulwa & Kriol communities). Relies heavily on water transport; services may be irregular. Select an individual route below.",
+      "advisory_es": "Municipio en la desembocadura del Río Grande de Matagalpa (comunidades Miskitas, Ulwas y Krioles). Depende del transporte acuático y los servicios pueden ser irregulares. Selecciona una ruta individual.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "Bluefields",
+          "role_en": "Regional Port Hub",
+          "role_es": "Puerto Regional Principal",
+          "mapsQuery": "Muelle Municipal Bluefields Nicaragua"
+        },
+        {
+          "name": "Karawala",
+          "role_en": "DRG Municipal Seat",
+          "role_es": "Cabecera Municipal DRG",
+          "mapsQuery": "Karawala Desembocadura de Rio Grande Nicaragua"
+        },
+        {
+          "name": "La Esperanza",
+          "role_en": "DRG River Community",
+          "role_es": "Comunidad Fluvial DRG",
+          "mapsQuery": "La Esperanza Desembocadura de Rio Grande Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "drg-bf-kw",
+      "mode": "sea",
+      "parentRegionId": "region-drg",
+      "subType_en": "DRG Coastal & River Route",
+      "subType_es": "Ruta Costera y Fluvial DRG",
+      "towns": [
+        "Bluefields",
+        "Desembocadura (DRG)"
+      ],
+      "title_en": "Bluefields → Karawala",
+      "title_es": "Bluefields → Karawala",
+      "origin_en": "Bluefields (Municipal Pier area)",
+      "origin_es": "Bluefields (zona Muelle Municipal)",
+      "destination_en": "Karawala (DRG Municipal Seat)",
+      "destination_es": "Karawala (Cabecera Municipal DRG)",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "Departure point to be confirmed locally",
+      "pier_es": "Punto de salida por confirmar localmente",
+      "advisory_en": "Outbound water route from Bluefields north along coastal lagoons/sea to Karawala. Services may be irregular.",
+      "advisory_es": "Ruta acuática de ida desde Bluefields hacia el norte hasta Karawala. Los servicios pueden ser irregulares.",
+      "historicalNote_en": "Historical indicative context (2022 report): Fast panga travel between Bluefields and Karawala has been reported at roughly 4 hours depending on sea and river conditions. Not a confirmed current schedule or guaranteed duration.",
+      "historicalNote_es": "Contexto histórico indicativo (reporte 2022): Se ha reportado un tiempo aproximado de 4 horas en panga rápida entre Bluefields y Karawala según el clima y el mar. No es un horario actual confirmado ni tiempo garantizado.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "Bluefields",
+          "role_en": "Departure Hub",
+          "role_es": "Punto de Salida",
+          "mapsQuery": "Bluefields Nicaragua"
+        },
+        {
+          "name": "Karawala",
+          "role_en": "Destination (DRG Seat)",
+          "role_es": "Destino (Cabecera DRG)",
+          "mapsQuery": "Karawala Desembocadura de Rio Grande Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "drg-kw-bf",
+      "mode": "sea",
+      "parentRegionId": "region-drg",
+      "subType_en": "DRG Coastal & River Route",
+      "subType_es": "Ruta Costera y Fluvial DRG",
+      "towns": [
+        "Bluefields",
+        "Desembocadura (DRG)"
+      ],
+      "title_en": "Karawala → Bluefields",
+      "title_es": "Karawala → Bluefields",
+      "origin_en": "Karawala (DRG Municipal Seat)",
+      "origin_es": "Karawala (Cabecera Municipal DRG)",
+      "destination_en": "Bluefields",
+      "destination_es": "Bluefields",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "Karawala landing (confirm locally)",
+      "pier_es": "Embarcadero de Karawala (confirmar localmente)",
+      "advisory_en": "Return water route from Karawala back to Bluefields. Departures depend on passenger demand, weather, and sea state.",
+      "advisory_es": "Ruta acuática de regreso desde Karawala hacia Bluefields. Las salidas dependen de la demanda, el clima y el oleaje.",
+      "historicalNote_en": "Historical indicative context (2022 report): Fast panga travel between Karawala and Bluefields has been reported at roughly 4 hours. Not a confirmed current schedule.",
+      "historicalNote_es": "Contexto histórico indicativo (reporte 2022): Se ha reportado un tiempo aproximado de 4 horas en panga rápida entre Karawala y Bluefields. No es un horario confirmado.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "Karawala",
+          "role_en": "Departure (DRG Seat)",
+          "role_es": "Salida (Cabecera DRG)",
+          "mapsQuery": "Karawala Desembocadura de Rio Grande Nicaragua"
+        },
+        {
+          "name": "Bluefields",
+          "role_en": "Destination Hub",
+          "role_es": "Destino Principal",
+          "mapsQuery": "Bluefields Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "drg-kw-le",
+      "mode": "sea",
+      "parentRegionId": "region-drg",
+      "subType_en": "DRG Local River Route",
+      "subType_es": "Ruta Fluvial Local DRG",
+      "towns": [
+        "Desembocadura (DRG)"
+      ],
+      "title_en": "Karawala → La Esperanza",
+      "title_es": "Karawala → La Esperanza",
+      "origin_en": "Karawala",
+      "origin_es": "Karawala",
+      "destination_en": "La Esperanza (DRG)",
+      "destination_es": "La Esperanza (DRG)",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "Local river landing (confirm in Karawala)",
+      "pier_es": "Embarcadero local (confirmar en Karawala)",
+      "advisory_en": "Internal community water connection within Desembocadura de Río Grande between Karawala and La Esperanza.",
+      "advisory_es": "Conexión fluvial comunitaria dentro de Desembocadura de Río Grande entre Karawala y La Esperanza.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "Karawala",
+          "role_en": "Departure (DRG Seat)",
+          "role_es": "Salida (Cabecera DRG)",
+          "mapsQuery": "Karawala Desembocadura de Rio Grande Nicaragua"
+        },
+        {
+          "name": "La Esperanza",
+          "role_en": "Destination Community",
+          "role_es": "Comunidad Destino",
+          "mapsQuery": "La Esperanza Desembocadura de Rio Grande Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "drg-le-kw",
+      "mode": "sea",
+      "parentRegionId": "region-drg",
+      "subType_en": "DRG Local River Route",
+      "subType_es": "Ruta Fluvial Local DRG",
+      "towns": [
+        "Desembocadura (DRG)"
+      ],
+      "title_en": "La Esperanza → Karawala",
+      "title_es": "La Esperanza → Karawala",
+      "origin_en": "La Esperanza (DRG)",
+      "origin_es": "La Esperanza (DRG)",
+      "destination_en": "Karawala (DRG Municipal Seat)",
+      "destination_es": "Karawala (Cabecera Municipal DRG)",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "Local river landing (confirm in La Esperanza)",
+      "pier_es": "Embarcadero local (confirmar en La Esperanza)",
+      "advisory_en": "Return community river connection from La Esperanza to Karawala within Desembocadura de Río Grande.",
+      "advisory_es": "Conexión fluvial comunitaria de regreso desde La Esperanza hacia Karawala dentro de Desembocadura de Río Grande.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "La Esperanza",
+          "role_en": "Departure Community",
+          "role_es": "Comunidad de Salida",
+          "mapsQuery": "La Esperanza Desembocadura de Rio Grande Nicaragua"
+        },
+        {
+          "name": "Karawala",
+          "role_en": "Destination (DRG Seat)",
+          "role_es": "Destino (Cabecera DRG)",
+          "mapsQuery": "Karawala Desembocadura de Rio Grande Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "region-lcrg",
+      "mode": "sea",
+      "isRegionalGroup": true,
+      "subRouteIds": [
+        "lcrg-bf-lc",
+        "lcrg-lc-bf",
+        "lcrg-lc-sp",
+        "lcrg-sp-lc"
+      ],
+      "subType_en": "Río Grande River Corridor",
+      "subType_es": "Corredor Fluvial Río Grande",
+      "towns": [
+        "Bluefields",
+        "La Cruz de Río Grande"
+      ],
+      "title_en": "La Cruz de Río Grande",
+      "title_es": "La Cruz de Río Grande",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "La Cruz de Río Grande • San Pedro del Norte (Paiwas)",
+      "pier_es": "La Cruz de Río Grande • San Pedro del Norte (Paiwas)",
+      "advisory_en": "Separate municipality from Desembocadura de Río Grande, located upriver along the Río Grande de Matagalpa. Connects downriver toward Bluefields and upriver to San Pedro del Norte (road access to interior Nicaragua).",
+      "advisory_es": "Municipio independiente de Desembocadura de Río Grande, ubicado río arriba sobre el Río Grande de Matagalpa. Conecta río abajo hacia Bluefields y río arriba hasta San Pedro del Norte (acceso terrestre al interior).",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Operator, schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Operador, horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "Bluefields",
+          "role_en": "Coastal Port Hub",
+          "role_es": "Puerto Costero Principal",
+          "mapsQuery": "Bluefields Nicaragua"
+        },
+        {
+          "name": "La Cruz de Río Grande",
+          "role_en": "Separate Municipality (Río Grande)",
+          "role_es": "Municipio Independiente (Río Grande)",
+          "mapsQuery": "La Cruz de Rio Grande Nicaragua"
+        },
+        {
+          "name": "San Pedro del Norte",
+          "role_en": "Upriver Road Junction (Paiwas)",
+          "role_es": "Empalme Fluvial-Terrestre (Paiwas)",
+          "mapsQuery": "San Pedro del Norte Paiwas Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "lcrg-bf-lc",
+      "mode": "sea",
+      "parentRegionId": "region-lcrg",
+      "subType_en": "Río Grande River Route",
+      "subType_es": "Ruta Fluvial Río Grande",
+      "towns": [
+        "Bluefields",
+        "La Cruz de Río Grande"
+      ],
+      "title_en": "Bluefields → La Cruz de Río Grande",
+      "title_es": "Bluefields → La Cruz de Río Grande",
+      "origin_en": "Bluefields",
+      "origin_es": "Bluefields",
+      "destination_en": "La Cruz de Río Grande",
+      "destination_es": "La Cruz de Río Grande",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "To be confirmed locally",
+      "pier_es": "Por confirmar localmente",
+      "advisory_en": "River/coastal water route from Bluefields up the Río Grande de Matagalpa to La Cruz de Río Grande.",
+      "advisory_es": "Ruta fluvial/costera desde Bluefields remontando el Río Grande de Matagalpa hacia La Cruz de Río Grande.",
+      "historicalNote_en": "Historical sources describe multi-hour panga travel linking Bluefields with La Cruz de Río Grande depending on river levels and weather. Not a confirmed current schedule.",
+      "historicalNote_es": "Fuentes históricas describen viajes en panga de varias horas conectando Bluefields con La Cruz de Río Grande según el caudal del río y el clima. No es un horario actual confirmado.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Operator, schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Operador, horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "Bluefields",
+          "role_en": "Departure Hub",
+          "role_es": "Punto de Salida",
+          "mapsQuery": "Bluefields Nicaragua"
+        },
+        {
+          "name": "La Cruz de Río Grande",
+          "role_en": "Destination Municipality",
+          "role_es": "Municipio Destino",
+          "mapsQuery": "La Cruz de Rio Grande Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "lcrg-lc-bf",
+      "mode": "sea",
+      "parentRegionId": "region-lcrg",
+      "subType_en": "Río Grande River Route",
+      "subType_es": "Ruta Fluvial Río Grande",
+      "towns": [
+        "Bluefields",
+        "La Cruz de Río Grande"
+      ],
+      "title_en": "La Cruz de Río Grande → Bluefields",
+      "title_es": "La Cruz de Río Grande → Bluefields",
+      "origin_en": "La Cruz de Río Grande",
+      "origin_es": "La Cruz de Río Grande",
+      "destination_en": "Bluefields",
+      "destination_es": "Bluefields",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "To be confirmed locally",
+      "pier_es": "Por confirmar localmente",
+      "advisory_en": "Downriver return journey along the Río Grande de Matagalpa and coast from La Cruz de Río Grande to Bluefields.",
+      "advisory_es": "Viaje de regreso río abajo por el Río Grande de Matagalpa y la costa desde La Cruz de Río Grande hacia Bluefields.",
+      "historicalNote_en": "Historical sources describe river panga connections downriver to Bluefields. Confirm current departures locally.",
+      "historicalNote_es": "Fuentes históricas describen conexiones fluviales en panga río abajo hacia Bluefields. Confirmar salidas vigentes localmente.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Operator, schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Operador, horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "La Cruz de Río Grande",
+          "role_en": "Departure Municipality",
+          "role_es": "Municipio de Salida",
+          "mapsQuery": "La Cruz de Rio Grande Nicaragua"
+        },
+        {
+          "name": "Bluefields",
+          "role_en": "Destination Hub",
+          "role_es": "Destino Principal",
+          "mapsQuery": "Bluefields Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "lcrg-lc-sp",
+      "mode": "sea",
+      "parentRegionId": "region-lcrg",
+      "subType_en": "Upriver Río Grande Route",
+      "subType_es": "Ruta Fluvial Río Arriba",
+      "towns": [
+        "La Cruz de Río Grande"
+      ],
+      "title_en": "La Cruz de Río Grande → San Pedro del Norte",
+      "title_es": "La Cruz de Río Grande → San Pedro del Norte",
+      "origin_en": "La Cruz de Río Grande",
+      "origin_es": "La Cruz de Río Grande",
+      "destination_en": "San Pedro del Norte (Paiwas)",
+      "destination_es": "San Pedro del Norte (Paiwas)",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "To be confirmed locally",
+      "pier_es": "Por confirmar localmente",
+      "advisory_en": "Upriver route along the Río Grande de Matagalpa to San Pedro del Norte (Paiwas), connecting river travel to inland road access.",
+      "advisory_es": "Ruta río arriba por el Río Grande de Matagalpa hasta San Pedro del Norte (Paiwas), conectando la vía fluvial con carreteras del interior.",
+      "historicalNote_en": "Historical river navigation links La Cruz de Río Grande upriver with San Pedro del Norte. Current operator schedules and fares are unverified.",
+      "historicalNote_es": "La navegación fluvial histórica conecta La Cruz de Río Grande río arriba con San Pedro del Norte. Horarios y tarifas actuales sin verificar.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Operator, schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Operador, horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "La Cruz de Río Grande",
+          "role_en": "Departure Municipality",
+          "role_es": "Municipio de Salida",
+          "mapsQuery": "La Cruz de Rio Grande Nicaragua"
+        },
+        {
+          "name": "San Pedro del Norte",
+          "role_en": "Destination (Paiwas Junction)",
+          "role_es": "Destino (Empalme Paiwas)",
+          "mapsQuery": "San Pedro del Norte Paiwas Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "lcrg-sp-lc",
+      "mode": "sea",
+      "parentRegionId": "region-lcrg",
+      "subType_en": "Downriver Río Grande Route",
+      "subType_es": "Ruta Fluvial Río Abajo",
+      "towns": [
+        "La Cruz de Río Grande"
+      ],
+      "title_en": "San Pedro del Norte → La Cruz de Río Grande",
+      "title_es": "San Pedro del Norte → La Cruz de Río Grande",
+      "origin_en": "San Pedro del Norte (Paiwas)",
+      "origin_es": "San Pedro del Norte (Paiwas)",
+      "destination_en": "La Cruz de Río Grande",
+      "destination_es": "La Cruz de Río Grande",
+      "duration": "To be confirmed",
+      "startingUsd": 0,
+      "startingNio": 0,
+      "pier_en": "To be confirmed locally",
+      "pier_es": "Por confirmar localmente",
+      "advisory_en": "Downriver return route from San Pedro del Norte (Paiwas) to La Cruz de Río Grande along the Río Grande de Matagalpa.",
+      "advisory_es": "Ruta de regreso río abajo desde San Pedro del Norte (Paiwas) hacia La Cruz de Río Grande por el Río Grande de Matagalpa.",
+      "historicalNote_en": "Historical river transport connects San Pedro del Norte downriver to La Cruz de Río Grande. Confirm current boat departures locally.",
+      "historicalNote_es": "El transporte fluvial histórico conecta San Pedro del Norte río abajo con La Cruz de Río Grande. Confirmar salidas vigentes localmente.",
+      "routeStatus": "to_be_confirmed",
+      "emptyConfirmation_en": "Operator, schedule and fare to be confirmed",
+      "emptyConfirmation_es": "Operador, horario y tarifa por confirmar",
+      "communityLocations": [
+        {
+          "name": "San Pedro del Norte",
+          "role_en": "Departure (Paiwas Junction)",
+          "role_es": "Salida (Empalme Paiwas)",
+          "mapsQuery": "San Pedro del Norte Paiwas Nicaragua"
+        },
+        {
+          "name": "La Cruz de Río Grande",
+          "role_en": "Destination Municipality",
+          "role_es": "Municipio Destino",
+          "mapsQuery": "La Cruz de Rio Grande Nicaragua"
+        }
+      ],
+      "imageUrl": "/images/transport/river-escondido-panga.jpg"
+    },
+    {
+      "id": "bus-bf-mg",
+      "mode": "bus",
+      "subType_en": "Direct Highway Express",
+      "subType_es": "Expreso Directo Carretera",
+      "towns": [
+        "Bluefields",
+        "Managua",
+        "Nueva Guinea"
+      ],
+      "title_en": "Bluefields ↔ Managua (Direct Highway)",
+      "title_es": "Bluefields ↔ Managua (Carretera Directa)",
+      "duration": "7h – 8h 30m",
+      "startingUsd": 9,
+      "startingNio": 320,
+      "pier_en": "Terminal Regional Bluefields ↔ Mercado Mayoreo, Managua",
+      "pier_es": "Terminal Regional Bluefields ↔ Mercado Mayoreo, Managua",
+      "advisory_en": "Direct paved Pacific–Caribbean highway via Nueva Guinea. Modern Yutong A/C coaches depart mainly from Mercado Mayoreo in Managua.",
+      "advisory_es": "Carretera pavimentada directa vía Nueva Guinea. Los buses modernos Yutong con A/C salen principalmente desde Mercado Mayoreo en Managua.",
+      "imageUrl": "/images/transport/bus-yutong-highway.jpg"
+    },
+    {
+      "id": "bus-er-mg",
+      "mode": "bus",
+      "subType_en": "Intercity + River Link",
+      "subType_es": "Interurbano + Conexión Río",
+      "towns": [
+        "El Rama",
+        "Managua"
+      ],
+      "title_en": "El Rama ↔ Managua",
+      "title_es": "El Rama ↔ Managua",
+      "duration": "5h – 5h 30m",
+      "startingUsd": 7,
+      "startingNio": 260,
+      "pier_en": "Terminal El Rama ↔ Mercado Iván Montenegro / Mayoreo",
+      "pier_es": "Terminal El Rama ↔ Mercado Iván Montenegro / Mayoreo",
+      "advisory_en": "Classic overland leg for travelers taking the Río Escondido panga. Bundled bus + boat tickets (~$18 USD) available.",
+      "advisory_es": "Tramo clásico para combinar con panga por el Río Escondido. Existen boletos combinados bus + panga (~$18 USD).",
+      "imageUrl": "/images/transport/bus-regional-terminal.jpg"
+    },
+    {
+      "id": "bus-bf-ng",
+      "mode": "bus",
+      "subType_en": "Regional Paved Highway",
+      "subType_es": "Bus Intermunicipal",
+      "towns": [
+        "Bluefields",
+        "Nueva Guinea"
+      ],
+      "title_en": "Bluefields ↔ Nueva Guinea",
+      "title_es": "Bluefields ↔ Nueva Guinea",
+      "duration": "2h 30m – 3h",
+      "startingUsd": 5,
+      "startingNio": 185,
+      "pier_en": "Terminal Regional Bluefields (El Pericón)",
+      "pier_es": "Terminal Regional Bluefields (Sector El Pericón)",
+      "advisory_en": "Fast paved highway link connecting Bluefields with Naciones Unidas and Nueva Guinea.",
+      "advisory_es": "Enlace rápido por carretera pavimentada conectando Bluefields con Naciones Unidas y Nueva Guinea.",
+      "imageUrl": "/images/transport/bus-yutong-highway.jpg"
+    },
+    {
+      "id": "bus-pl-kh",
+      "mode": "bus",
+      "subType_en": "Local Microbus",
+      "subType_es": "Microbús Local",
+      "towns": [
+        "Pearl Lagoon"
+      ],
+      "title_en": "Pearl Lagoon ↔ Kukra Hill",
+      "title_es": "Laguna de Perlas ↔ Kukra Hill",
+      "duration": "1h – 1h 15m",
+      "startingUsd": 3,
+      "startingNio": 110,
+      "pier_en": "Parada Central Laguna de Perlas",
+      "pier_es": "Parada Central Laguna de Perlas",
+      "advisory_en": "Local rural coaster/microbus serving lagoon communities; confirm afternoon return times locally.",
+      "advisory_es": "Microbús rural que conecta las comunidades de la laguna; confirmar última salida en parada.",
+      "imageUrl": "/images/transport/bus-regional-terminal.jpg"
+    }
+  ],
+  "operators": [
+    {
+      "id": "sea-rio-escondido",
+      "routeId": "bf-ci",
+      "mode": "sea",
+      "name": "Ferry Río Escondido (EPN)",
+      "vesselType_en": "Passenger & Cargo Ocean Ferry",
+      "vesselType_es": "Ferry Marítimo de Pasajeros y Carga",
+      "town": "Bluefields",
+      "phone": "+505 2572 1412",
+      "priceUsd": 8.5,
+      "priceNio": 310,
+      "priceNote_en": "C$ 250–320 NIO one-way",
+      "priceNote_es": "C$ 250–320 NIO solo ida",
+      "duration": "5h – 6h",
+      "pier_en": "Muelle Municipal de Bluefields (EPN Office)",
+      "pier_es": "Muelle Municipal de Bluefields (Oficina EPN)",
+      "hours_en": "Wed & Sat 9:00 AM (Return Thu & Sun 9:00 AM)",
+      "hours_es": "Mié y Sáb 9:00 AM (Regreso Jue y Dom 9:00 AM)",
+      "weeklySchedule": {
+        "mon": "No departure / Sin salida",
+        "tue": "No departure (Ticket sales open at EPN)",
+        "wed": "9:00 AM (Bluefields → Big Corn Island)",
+        "thu": "9:00 AM (Big Corn Island → Bluefields)",
+        "fri": "No departure (Ticket sales open at EPN)",
+        "sat": "9:00 AM (Bluefields → Big Corn Island)",
+        "sun": "9:00 AM (Big Corn Island → Bluefields)"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "EPN / Regional Port Schedule",
+      "featured": true,
+      "imageUrl": "/images/transport/ferry-corn-island.jpg",
+      "details_en": "Primary state-operated ocean ferry linking Bluefields with Big Corn Island across 70 km of Caribbean Sea. Budget-friendly alternative to flying.",
+      "details_es": "Ferry marítimo principal operado por EPN entre Bluefields y Big Corn Island (70 km de mar abierto). Alternativa económica al vuelo.",
+      "tips_en": [
+        "Buy tickets 1 day prior at the EPN office in Bluefields during peak season.",
+        "Bring motion-sickness tablets, snacks, water, and a light jacket for sea breeze.",
+        "Open-sea schedule is weather-dependent; verify at the wharf the evening before."
+      ],
+      "tips_es": [
+        "Compra tu boleto 1 día antes en la oficina de EPN en temporada alta.",
+        "Lleva pastillas para el mareo, agua, comida ligera y abrigo para la brisa.",
+        "Las salidas dependen del clima y oleaje; confirma en el muelle la tarde anterior."
+      ]
+    },
+    {
+      "id": "sea-hilario-sanchez",
+      "routeId": "bf-ci",
+      "mode": "sea",
+      "name": "Barco Hilario Sánchez",
+      "vesselType_en": "Cargo & Passenger Ship",
+      "vesselType_es": "Barco de Carga y Pasajeros",
+      "town": "Corn Islands",
+      "phone": "+505 2572 1412",
+      "priceUsd": 8,
+      "priceNio": 290,
+      "priceNote_en": "C$ 250–300 NIO one-way",
+      "priceNote_es": "C$ 250–300 NIO solo ida",
+      "duration": "5h 30m – 6h 30m",
+      "pier_en": "Muelle Municipal de Bluefields / Big Corn Wharf",
+      "pier_es": "Muelle Municipal Bluefields / Muelle Big Corn",
+      "hours_en": "Alternating Wed/Sat 9:00 AM (Confirm at EPN)",
+      "hours_es": "Rotación Mié/Sáb 9:00 AM (Confirmar en EPN)",
+      "weeklySchedule": {
+        "mon": "El Rama – Bluefields cargo/passenger leg (select weeks)",
+        "tue": "Port loading in Bluefields",
+        "wed": "9:00 AM (Bluefields → Big Corn, rotating schedule)",
+        "thu": "9:00 AM (Big Corn → Bluefields)",
+        "fri": "Port maintenance / cargo",
+        "sat": "9:00 AM (Bluefields → Big Corn, rotating schedule)",
+        "sun": "9:00 AM (Big Corn → Bluefields)"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "EPN / Port Captaincy",
+      "featured": false,
+      "imageUrl": "/images/transport/ferry-corn-island.jpg",
+      "details_en": "Alternate Caribbean passenger-cargo vessel serving the Bluefields–Corn Island corridor alongside Ferry Río Escondido.",
+      "details_es": "Embarcación alterna de carga y pasajeros que cubre el corredor Bluefields–Corn Island junto al Ferry Río Escondido.",
+      "tips_en": [
+        "Confirm at Muelle Municipal which vessel is assigned for your sailing date.",
+        "Arrive at least 60–90 minutes prior for boarding and luggage check."
+      ],
+      "tips_es": [
+        "Confirma en el Muelle Municipal qué barco zarpa en tu fecha.",
+        "Llega con 60–90 minutos de anticipación para embarque y equipaje."
+      ]
+    },
+    {
+      "id": "sea-corn-panga",
+      "routeId": "bc-lc",
+      "mode": "sea",
+      "name": "Lancha Pública Municipal (Big ↔ Little Corn)",
+      "vesselType_en": "Public Open Panga",
+      "vesselType_es": "Panga Pública Municipal",
+      "town": "Corn Islands",
+      "phone": "+505 8834 9910",
+      "priceUsd": 10,
+      "priceNio": 366,
+      "priceNote_en": "$10 USD one-way at dock office",
+      "priceNote_es": "$10 USD solo ida en taquilla",
+      "duration": "25 – 30m",
+      "pier_en": "Big Corn Municipal Dock (Brig Bay)",
+      "pier_es": "Muelle Municipal Big Corn (Brig Bay)",
+      "hours_en": "To Little Corn: 10:00 AM, 4:30 PM • Return: 6:30 AM, 1:30 PM",
+      "hours_es": "A Little Corn: 10:00 AM, 4:30 PM • Regreso: 6:30 AM, 1:30 PM",
+      "weeklySchedule": {
+        "mon": "Big→Little: 10:00 AM, 4:30 PM | Little→Big: 6:30 AM, 1:30 PM",
+        "tue": "Big→Little: 10:00 AM, 4:30 PM | Little→Big: 6:30 AM, 1:30 PM",
+        "wed": "Big→Little: 10:00 AM, 4:30 PM | Little→Big: 6:30 AM, 1:30 PM",
+        "thu": "Big→Little: 10:00 AM, 4:30 PM | Little→Big: 6:30 AM, 1:30 PM",
+        "fri": "Big→Little: 10:00 AM, 4:30 PM | Little→Big: 6:30 AM, 1:30 PM",
+        "sat": "Big→Little: 10:00 AM, 4:30 PM | Little→Big: 6:30 AM, 1:30 PM",
+        "sun": "Big→Little: 10:00 AM, 4:30 PM | Little→Big: 6:30 AM, 1:30 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Big Corn Municipal Dock",
+      "featured": true,
+      "imageUrl": "/images/transport/panga-little-corn.jpg",
+      "details_en": "Official public panga crossing between Big Corn and Little Corn Island. The 4:30 PM departure aligns with afternoon flights; the 6:30 AM return connects to morning flights.",
+      "details_es": "Panga pública oficial entre Big Corn y Little Corn Island. La salida de las 4:30 PM coincide con vuelos vespertinos; el regreso de las 6:30 AM conecta con vuelos matutinos.",
+      "tips_en": [
+        "First-come, first-served tickets sold at the municipal dock ticket office before boarding.",
+        "Large suitcases go under a dry tarp, but passengers and daypacks WILL get ocean spray—use dry bags.",
+        "During low season or rough seas, frequency can adjust to 1 crossing/day; check locally."
+      ],
+      "tips_es": [
+        "Boletos por orden de llegada en la taquilla del muelle antes de abordar.",
+        "El equipaje grande va cubierto, pero pasajeros y mochilas se mojan—usa bolsas secas.",
+        "En temporada baja o mal tiempo puede reducirse a 1 salida diaria; confirmar en el muelle."
+      ]
+    },
+    {
+      "id": "sea-pl-colectiva",
+      "routeId": "bf-pl",
+      "mode": "sea",
+      "name": "Pangas Colectivas Laguna de Perlas",
+      "vesselType_en": "Public Coastal Panga",
+      "vesselType_es": "Panga Colectiva Pública",
+      "town": "Bluefields",
+      "phone": "+505 8812 3401",
+      "priceUsd": 7,
+      "priceNio": 256,
+      "priceNote_en": "$6–$10 USD (C$ 220–365 NIO)",
+      "priceNote_es": "$6–$10 USD (C$ 220–365 NIO)",
+      "duration": "1h – 1h 30m",
+      "pier_en": "Muelle Municipal de Bluefields",
+      "pier_es": "Muelle Municipal de Bluefields",
+      "hours_en": "8:00 AM, 11:00 AM, 3:00 PM",
+      "hours_es": "8:00 AM, 11:00 AM, 3:00 PM",
+      "weeklySchedule": {
+        "mon": "8:00 AM, 11:00 AM, 3:00 PM",
+        "tue": "8:00 AM, 11:00 AM, 3:00 PM",
+        "wed": "8:00 AM, 11:00 AM, 3:00 PM",
+        "thu": "8:00 AM, 11:00 AM, 3:00 PM",
+        "fri": "8:00 AM, 11:00 AM, 3:00 PM",
+        "sat": "8:00 AM, 11:30 AM, 2:30 PM",
+        "sun": "8:30 AM, 2:00 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Muelle Municipal Bluefields",
+      "featured": true,
+      "imageUrl": "/images/transport/pier-bluefields-lagoon.jpg",
+      "details_en": "Daily public speedboats connecting Bluefields with Pearl Lagoon, making brief community stops along Kukra Hill and Haulover.",
+      "details_es": "Lanchas colectivas diarias entre Bluefields y Laguna de Perlas, con paradas rápidas en Kukra Hill y Haulover.",
+      "tips_en": [
+        "Arrive at Muelle Municipal 30–45 minutes early to buy tickets and secure a covered bench.",
+        "Wrap electronics and clothes inside heavy plastic bags against rain or lagoon spray."
+      ],
+      "tips_es": [
+        "Llega al Muelle Municipal 30–45 minutos antes para asegurar boleto y asiento.",
+        "Protege electrónicos y ropa en bolsas plásticas por lluvia o salpicaduras."
+      ]
+    },
+    {
+      "id": "sea-pl-express",
+      "routeId": "bf-pl",
+      "mode": "sea",
+      "name": "Cooperativa Acuática Pearl Lagoon",
+      "vesselType_en": "Covered Express Panga",
+      "vesselType_es": "Panga Rápida Techada",
+      "town": "Pearl Lagoon",
+      "phone": "+505 8741 9022",
+      "priceUsd": 8,
+      "priceNio": 293,
+      "duration": "1h 10m",
+      "pier_en": "Pearl Lagoon Wharf ↔ Muelle Bluefields",
+      "pier_es": "Muelle Laguna de Perlas ↔ Muelle Bluefields",
+      "hours_en": "From Pearl Lagoon: 6:30 AM, 12:30 PM",
+      "hours_es": "Desde Laguna de Perlas: 6:30 AM, 12:30 PM",
+      "weeklySchedule": {
+        "mon": "6:30 AM, 12:30 PM (Return to Bluefields)",
+        "tue": "6:30 AM, 12:30 PM (Return to Bluefields)",
+        "wed": "6:30 AM, 12:30 PM (Return to Bluefields)",
+        "thu": "6:30 AM, 12:30 PM (Return to Bluefields)",
+        "fri": "6:30 AM, 12:30 PM (Return to Bluefields)",
+        "sat": "7:00 AM, 1:00 PM",
+        "sun": "7:30 AM, 1:30 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Pearl Lagoon Pier",
+      "featured": false,
+      "imageUrl": "/images/transport/pier-bluefields-lagoon.jpg",
+      "details_en": "Morning and midday return service from Pearl Lagoon communities into Bluefields with rain canopy and life jackets.",
+      "details_es": "Servicio matutino y de mediodía desde Laguna de Perlas hacia Bluefields con toldo para lluvia y chalecos.",
+      "tips_en": [
+        "Great early departure if connecting to midday buses or afternoon flights out of Bluefields."
+      ],
+      "tips_es": [
+        "Ideal para conectar con buses de mediodía o vuelos desde Bluefields."
+      ]
+    },
+    {
+      "id": "sea-rama-panga",
+      "routeId": "bf-er",
+      "mode": "sea",
+      "name": "Pangas Rápidas Río Escondido",
+      "vesselType_en": "Fast River Panga",
+      "vesselType_es": "Panga Rápida Fluvial",
+      "town": "El Rama",
+      "phone": "+505 8511 7789",
+      "priceUsd": 6,
+      "priceNio": 220,
+      "priceNote_en": "C$ 150–250 NIO + C$ 5 dock fee",
+      "priceNote_es": "C$ 150–250 NIO + C$ 5 muelle",
+      "duration": "1h 30m – 2h",
+      "pier_en": "Muelle Municipal Bluefields ↔ Muelle El Rama",
+      "pier_es": "Muelle Municipal Bluefields ↔ Muelle El Rama",
+      "hours_en": "Starting 6:00 AM (Morning turnaround & on fill)",
+      "hours_es": "Desde las 6:00 AM (Salidas matutinas al llenar)",
+      "weeklySchedule": {
+        "mon": "6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM",
+        "tue": "6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM",
+        "wed": "6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM",
+        "thu": "6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM",
+        "fri": "6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM",
+        "sat": "6:00 AM, 9:00 AM, 1:00 PM",
+        "sun": "6:30 AM, 12:30 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Río Escondido River Cooperative",
+      "featured": true,
+      "imageUrl": "/images/transport/river-escondido-panga.jpg",
+      "details_en": "High-speed river boats navigating the lush Río Escondido between Bluefields and El Rama, timed to meet Managua express buses.",
+      "details_es": "Pangas rápidas por el Río Escondido entre Bluefields y El Rama, sincronizadas con los buses hacia Managua.",
+      "tips_en": [
+        "Can be purchased as a bundled Bus + Panga ticket from Managua (~$18 USD).",
+        "Small C$ 5 municipal dock fee is collected separately at boarding."
+      ],
+      "tips_es": [
+        "Se puede adquirir en boleto combinado Bus + Panga desde Managua (~$18 USD).",
+        "Se cobra un arancel portuario de C$ 5 al abordar."
+      ]
+    },
+    {
+      "id": "sea-rama-barco",
+      "routeId": "bf-er",
+      "mode": "sea",
+      "name": "Barco de Carga / Pasajeros El Rama",
+      "vesselType_en": "River Cargo Ferry",
+      "vesselType_es": "Barco Fluvial de Carga",
+      "town": "El Rama",
+      "phone": "+505 8799 2045",
+      "priceUsd": 5,
+      "priceNio": 185,
+      "priceNote_en": "C$ 170–250 NIO",
+      "priceNote_es": "C$ 170–250 NIO",
+      "duration": "6h – 8h",
+      "pier_en": "Muelle de Carga Bluefields ↔ Puerto El Rama",
+      "pier_es": "Muelle de Carga Bluefields ↔ Puerto El Rama",
+      "hours_en": "Select days (Mon / Wed / Fri)",
+      "hours_es": "Días seleccionados (Lun / Mié / Vie)",
+      "weeklySchedule": {
+        "mon": "Morning departure (Confirm cargo schedule)",
+        "tue": "No departure / Sin salida",
+        "wed": "Morning departure (Confirm cargo schedule)",
+        "thu": "No departure / Sin salida",
+        "fri": "Morning departure (Confirm cargo schedule)",
+        "sat": "No departure / Sin salida",
+        "sun": "No departure / Sin salida"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "EPN River Port",
+      "featured": false,
+      "imageUrl": "/images/transport/ferry-corn-island.jpg",
+      "details_en": "Slow scenic cargo and passenger river vessel ideal for transporting heavy supplies, motorcycles, or budget river travel.",
+      "details_es": "Embarcación fluvial de carga y pasajeros ideal para trasladar mercancía pesada, motos o viajar económico.",
+      "tips_en": [
+        "Bring a hammock or cushion and food for the 6–8 hour river voyage."
+      ],
+      "tips_es": [
+        "Lleva hamaca o cojín y alimentos para la travesía fluvial de 6 a 8 horas."
+      ]
+    },
+    {
+      "id": "sea-el-bluff",
+      "routeId": "bf-eb",
+      "mode": "sea",
+      "name": "Pangas de Bahía El Bluff",
+      "vesselType_en": "Frequent Bay Panga",
+      "vesselType_es": "Panga Frecuente de Bahía",
+      "town": "Bluefields",
+      "phone": "+505 8620 4410",
+      "priceUsd": 1.5,
+      "priceNio": 55,
+      "priceNote_en": "C$ 40–70 NIO one-way",
+      "priceNote_es": "C$ 40–70 NIO solo ida",
+      "duration": "15 – 20m",
+      "pier_en": "Muelle Municipal de Bluefields",
+      "pier_es": "Muelle Municipal de Bluefields",
+      "hours_en": "Frequent 6:00 AM – 5:30 PM (Depart when full)",
+      "hours_es": "Frecuente 6:00 AM – 5:30 PM (Al llenar cupo)",
+      "weeklySchedule": {
+        "mon": "Continuous 6:00 AM – 5:30 PM",
+        "tue": "Continuous 6:00 AM – 5:30 PM",
+        "wed": "Continuous 6:00 AM – 5:30 PM",
+        "thu": "Continuous 6:00 AM – 5:30 PM",
+        "fri": "Continuous 6:00 AM – 5:30 PM",
+        "sat": "Continuous 6:30 AM – 5:00 PM",
+        "sun": "Continuous 7:00 AM – 4:30 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Bluefields Bay Cooperative",
+      "featured": true,
+      "imageUrl": "/images/transport/pier-bluefields-lagoon.jpg",
+      "details_en": "Quick 15–20 minute public boat crossing from Bluefields Municipal Pier to El Bluff port peninsula and Caribbean beach.",
+      "details_es": "Cruce rápido de 15–20 minutos desde el Muelle Municipal de Bluefields hacia la península y playa de El Bluff.",
+      "tips_en": [
+        "No advance booking needed; pay cash in Córdobas (C$ 40–70) at the pier.",
+        "Last afternoon return boats usually leave El Bluff before dusk."
+      ],
+      "tips_es": [
+        "No requiere reserva previa; paga en efectivo en Córdobas (C$ 40–70) en el muelle.",
+        "Las últimas pangas de regreso desde El Bluff salen antes del atardecer."
+      ]
+    },
+    {
+      "id": "sea-kukra-hill",
+      "routeId": "bf-kh",
+      "mode": "sea",
+      "name": "Lancha Colectiva Kukra Hill",
+      "vesselType_en": "Waterway Panga",
+      "vesselType_es": "Panga Acuática",
+      "town": "Bluefields",
+      "phone": "+505 8490 1123",
+      "priceUsd": 5,
+      "priceNio": 185,
+      "priceNote_en": "C$ 180–200 NIO",
+      "priceNote_es": "C$ 180–200 NIO",
+      "duration": "1h",
+      "pier_en": "Muelle Municipal de Bluefields",
+      "pier_es": "Muelle Municipal de Bluefields",
+      "hours_en": "6:00 AM, 11:00 AM, 3:00 PM",
+      "hours_es": "6:00 AM, 11:00 AM, 3:00 PM",
+      "weeklySchedule": {
+        "mon": "6:00 AM, 11:00 AM, 3:00 PM",
+        "tue": "6:00 AM, 11:00 AM, 3:00 PM",
+        "wed": "6:00 AM, 11:00 AM, 3:00 PM",
+        "thu": "6:00 AM, 11:00 AM, 3:00 PM",
+        "fri": "6:00 AM, 11:00 AM, 3:00 PM",
+        "sat": "6:30 AM, 11:30 AM, 2:30 PM",
+        "sun": "7:00 AM, 2:00 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Muelle Municipal Bluefields",
+      "featured": false,
+      "imageUrl": "/images/transport/river-escondido-panga.jpg",
+      "details_en": "Regular public panga route linking Bluefields with Kukra Hill, connecting onward to rural Pearl Lagoon microbuses.",
+      "details_es": "Ruta pública de pangas entre Bluefields y Kukra Hill, con enlace terrestre hacia Laguna de Perlas.",
+      "tips_en": [
+        "Departures can shift slightly based on passenger load and weather."
+      ],
+      "tips_es": [
+        "Los horarios pueden variar levemente según demanda de pasajeros y clima."
+      ]
+    },
+    {
+      "id": "bus-yutong-express",
+      "routeId": "bus-bf-mg",
+      "mode": "bus",
+      "name": "Expreso Directo Yutong A/C (Bluefields ↔ Managua)",
+      "vesselType_en": "Modern Yutong A/C Coach",
+      "vesselType_es": "Autobús Moderno Yutong A/C",
+      "town": "Bluefields",
+      "phone": "+505 8821 4400",
+      "priceUsd": 12,
+      "priceNio": 440,
+      "priceNote_en": "C$ 320–550 NIO ($9–$15 USD)",
+      "priceNote_es": "C$ 320–550 NIO ($9–$15 USD)",
+      "duration": "7h – 8h",
+      "pier_en": "Terminal Regional Bluefields (El Pericón) ↔ Mercado Mayoreo, Managua",
+      "pier_es": "Terminal Regional Bluefields (El Pericón) ↔ Mercado Mayoreo, Managua",
+      "hours_en": "5:00 AM, 11:30 AM, 9:00 PM, 11:00 PM",
+      "hours_es": "5:00 AM, 11:30 AM, 9:00 PM, 11:00 PM",
+      "weeklySchedule": {
+        "mon": "5:00 AM, 11:30 AM, 9:00 PM, 11:00 PM",
+        "tue": "5:00 AM, 11:30 AM, 9:00 PM, 11:00 PM",
+        "wed": "5:00 AM, 11:30 AM, 9:00 PM, 11:00 PM",
+        "thu": "5:00 AM, 11:30 AM, 9:00 PM, 11:00 PM",
+        "fri": "5:00 AM, 11:30 AM, 9:00 PM, 11:00 PM",
+        "sat": "5:00 AM, 11:30 AM, 9:00 PM",
+        "sun": "5:30 AM, 1:00 PM, 9:00 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Mercado Mayoreo / RACCS Terminal",
+      "featured": true,
+      "imageUrl": "/images/transport/bus-yutong-highway.jpg",
+      "details_en": "Direct air-conditioned Yutong highway buses running along the paved Pacific–Caribbean corridor via Nueva Guinea and Juigalpa.",
+      "details_es": "Unidades modernas Yutong con aire acondicionado por la carretera pavimentada vía Nueva Guinea y Juigalpa.",
+      "tips_en": [
+        "In Managua, most direct Bluefields highway buses now depart from Mercado Mayoreo (not Iván Montenegro).",
+        "Overnight buses (9:00 PM / 11:00 PM) arrive in Bluefields early enough to catch the 9:00 AM Wed/Sat Corn Island ferry!",
+        "Buy tickets at the terminal window early—A/C seats sell out on weekends."
+      ],
+      "tips_es": [
+        "En Managua, la mayoría de expresos directos a Bluefields salen desde Mercado Mayoreo.",
+        "Los buses nocturnos (9:00 PM / 11:00 PM) llegan a tiempo para el ferry de las 9:00 AM a Corn Island (Mié/Sáb).",
+        "Compra tu boleto temprano en ventanilla; los fines de semana se agotan rápido."
+      ]
+    },
+    {
+      "id": "bus-bf-mg-regular",
+      "routeId": "bus-bf-mg",
+      "mode": "bus",
+      "name": "Bus Interurbano Bluefields – Managua",
+      "vesselType_en": "Regular Intercity Bus",
+      "vesselType_es": "Bus Interurbano Regular",
+      "town": "Managua",
+      "phone": "+505 8765 3120",
+      "priceUsd": 9,
+      "priceNio": 320,
+      "priceNote_en": "C$ 320 NIO official base fare",
+      "priceNote_es": "C$ 320 NIO tarifa base oficial",
+      "duration": "8h – 8h 30m",
+      "pier_en": "Mercado Mayoreo, Managua ↔ Terminal Regional Bluefields",
+      "pier_es": "Mercado Mayoreo, Managua ↔ Terminal Regional Bluefields",
+      "hours_en": "4:00 AM, 6:00 AM, 2:00 PM, 7:00 PM",
+      "hours_es": "4:00 AM, 6:00 AM, 2:00 PM, 7:00 PM",
+      "weeklySchedule": {
+        "mon": "4:00 AM, 6:00 AM, 2:00 PM, 7:00 PM",
+        "tue": "4:00 AM, 6:00 AM, 2:00 PM, 7:00 PM",
+        "wed": "4:00 AM, 6:00 AM, 2:00 PM, 7:00 PM",
+        "thu": "4:00 AM, 6:00 AM, 2:00 PM, 7:00 PM",
+        "fri": "4:00 AM, 6:00 AM, 2:00 PM, 7:00 PM",
+        "sat": "4:30 AM, 6:30 AM, 7:00 PM",
+        "sun": "5:00 AM, 1:00 PM, 7:00 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Mercado Mayoreo Bus Bays",
+      "featured": false,
+      "imageUrl": "/images/transport/bus-regional-terminal.jpg",
+      "details_en": "Economical direct highway bus service with intermediate stops along Juigalpa, Muelle de los Bueyes, and Nueva Guinea.",
+      "details_es": "Servicio interurbano económico por carretera directa con paradas en Juigalpa, Muelle de los Bueyes y Nueva Guinea.",
+      "tips_en": [
+        "Carry small Córdoba bills for roadside snack stops in Juigalpa or Muelle de los Bueyes."
+      ],
+      "tips_es": [
+        "Lleva efectivo en córdobas para paradas de comida en Juigalpa o Muelle de los Bueyes."
+      ]
+    },
+    {
+      "id": "bus-er-mg-express",
+      "routeId": "bus-er-mg",
+      "mode": "bus",
+      "name": "Expreso El Rama – Managua (Conexión Panga)",
+      "vesselType_en": "Express Intercity Coach",
+      "vesselType_es": "Bus Expreso Interurbano",
+      "town": "El Rama",
+      "phone": "+505 8540 9912",
+      "priceUsd": 8,
+      "priceNio": 295,
+      "priceNote_en": "C$ 250–330 NIO (~$18 USD w/ panga)",
+      "priceNote_es": "C$ 250–330 NIO (~$18 USD con panga)",
+      "duration": "5h – 5h 30m",
+      "pier_en": "Terminal El Rama ↔ Mercado Iván Montenegro / Mayoreo",
+      "pier_es": "Terminal El Rama ↔ Mercado Iván Montenegro / Mayoreo",
+      "hours_en": "4:30 AM – 4:30 PM (Every 60–90m)",
+      "hours_es": "4:30 AM – 4:30 PM (Cada 60–90m)",
+      "weeklySchedule": {
+        "mon": "4:30 AM, 6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM, 4:30 PM",
+        "tue": "4:30 AM, 6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM, 4:30 PM",
+        "wed": "4:30 AM, 6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM, 4:30 PM",
+        "thu": "4:30 AM, 6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM, 4:30 PM",
+        "fri": "4:30 AM, 6:00 AM, 8:00 AM, 10:30 AM, 1:30 PM, 4:30 PM",
+        "sat": "5:00 AM, 7:30 AM, 11:00 AM, 3:00 PM",
+        "sun": "5:30 AM, 9:00 AM, 2:30 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "El Rama Central Terminal",
+      "featured": true,
+      "imageUrl": "/images/transport/bus-regional-terminal.jpg",
+      "details_en": "Frequent intercity buses connecting El Rama with Managua, synchronized with Río Escondido fast pangas arriving from Bluefields.",
+      "details_es": "Buses frecuentes entre El Rama y Managua, sincronizados con la llegada de pangas rápidas desde Bluefields.",
+      "tips_en": [
+        "Terminal Costa Atlántica at Mercado Iván Montenegro still sells traditional Bus + Boat combos to Bluefields."
+      ],
+      "tips_es": [
+        "La Terminal Costa Atlántica en Mercado Iván Montenegro aún ofrece boletos combinados Bus + Panga."
+      ]
+    },
+    {
+      "id": "bus-bf-ng-coop",
+      "routeId": "bus-bf-ng",
+      "mode": "bus",
+      "name": "Cooperativa Bluefields – Nueva Guinea",
+      "vesselType_en": "Regional Highway Bus",
+      "vesselType_es": "Bus Regional de Carretera",
+      "town": "Nueva Guinea",
+      "phone": "+505 8498 7710",
+      "priceUsd": 6,
+      "priceNio": 220,
+      "priceNote_en": "$5–$10 USD depending on unit",
+      "priceNote_es": "$5–$10 USD según unidad",
+      "duration": "2h 30m – 3h",
+      "pier_en": "Terminal Regional Bluefields (El Pericón)",
+      "pier_es": "Terminal Regional Bluefields (El Pericón)",
+      "hours_en": "6:00 AM, 10:30 AM, 3:00 PM",
+      "hours_es": "6:00 AM, 10:30 AM, 3:00 PM",
+      "weeklySchedule": {
+        "mon": "6:00 AM, 10:30 AM, 3:00 PM",
+        "tue": "6:00 AM, 10:30 AM, 3:00 PM",
+        "wed": "6:00 AM, 10:30 AM, 3:00 PM",
+        "thu": "6:00 AM, 10:30 AM, 3:00 PM",
+        "fri": "6:00 AM, 10:30 AM, 3:00 PM",
+        "sat": "6:30 AM, 1:30 PM",
+        "sun": "7:00 AM, 2:00 PM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Bluefields Regional Terminal",
+      "featured": false,
+      "imageUrl": "/images/transport/bus-yutong-highway.jpg",
+      "details_en": "Daily paved-highway bus connecting Bluefields with Naciones Unidas and Nueva Guinea.",
+      "details_es": "Bus diario por carretera pavimentada conectando Bluefields con Naciones Unidas y Nueva Guinea.",
+      "tips_en": [
+        "Confirm departure bay at El Pericón terminal 30 minutes prior."
+      ],
+      "tips_es": [
+        "Confirma el andén en la terminal El Pericón 30 minutos antes."
+      ]
+    },
+    {
+      "id": "bus-pl-kh-local",
+      "routeId": "bus-pl-kh",
+      "mode": "bus",
+      "name": "Microbús Laguna de Perlas – Kukra Hill",
+      "vesselType_en": "Local Rural Coaster",
+      "vesselType_es": "Microbús Rural",
+      "town": "Pearl Lagoon",
+      "phone": "+505 8477 6512",
+      "priceUsd": 3,
+      "priceNio": 110,
+      "duration": "1h – 1h 15m",
+      "pier_en": "Parada Central Laguna de Perlas",
+      "pier_es": "Parada Central Laguna de Perlas",
+      "hours_en": "6:30 AM, 11:00 AM, 3:30 PM",
+      "hours_es": "6:30 AM, 11:00 AM, 3:30 PM",
+      "weeklySchedule": {
+        "mon": "6:30 AM, 11:00 AM, 3:30 PM",
+        "tue": "6:30 AM, 11:00 AM, 3:30 PM",
+        "wed": "6:30 AM, 11:00 AM, 3:30 PM",
+        "thu": "6:30 AM, 11:00 AM, 3:30 PM",
+        "fri": "6:30 AM, 11:00 AM, 3:30 PM",
+        "sat": "7:00 AM, 2:00 PM",
+        "sun": "8:00 AM"
+      },
+      "updatedDate": "Dec 2026",
+      "verifiedSource": "Pearl Lagoon Local Stop",
+      "featured": false,
+      "imageUrl": "/images/transport/bus-regional-terminal.jpg",
+      "details_en": "Local microbus serving communities between Pearl Lagoon and Kukra Hill.",
+      "details_es": "Microbús local que conecta las comunidades entre Laguna de Perlas y Kukra Hill.",
+      "tips_en": [
+        "Pay in cash (Córdobas) directly to the driver or collector."
+      ],
+      "tips_es": [
+        "Pago en efectivo en Córdobas directamente al conductor o cobrador."
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "id": "ho-1",
+      "name": "Hotel Oasis Bluefields",
+      "hotelType": "Boutique Hotel • 13 Rooms",
+      "town": "Bluefields",
+      "phone": "+505 2572 1480",
+      "priceUsd": 55,
+      "priceNio": 2014,
+      "priceLabel": "$55 USD / C$ 2,014",
+      "highlights": "13 Rooms • A/C • Breakfast",
+      "address_en": "Esquina Opuesta al Muelle Municipal, Barrio Pointeen, Bluefields",
+      "address_es": "Esquina Opuesta al Muelle Municipal, Barrio Pointeen, Bluefields",
+      "checkIn_en": "12:00 PM",
+      "checkIn_es": "12:00 PM",
+      "checkOut_en": "2:00 PM",
+      "checkOut_es": "2:00 PM",
+      "hours_en": "Check-in 12:00 PM • Check-out 2:00 PM • 24h Desk",
+      "hours_es": "Check-in 12:00 PM • Check-out 2:00 PM • Recepción 24h",
+      "updatedDate": "Dec 2026",
+      "featured": true,
+      "has3DWalkthrough": false,
+      "imageUrl": "",
+      "gallery": [],
+      "externalPhotoLinks": [
+        {
+          "label": "Expedia",
+          "url": "https://www.expedia.com/Bluefields-Hotels-Hotel-Oasis.h16288811.Hotel-Information"
+        },
+        {
+          "label": "Hotels.com",
+          "url": "https://www.hotels.com/ho624903/hotel-oasis-bluefields-nicaragua/"
+        },
+        {
+          "label": "Google Maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Hotel+Oasis+Bluefields+Nicaragua"
+        }
+      ],
+      "rooms": [
+        {
+          "id": "ho1-standard",
+          "name_en": "Standard Room",
+          "name_es": "Habitación Estándar",
+          "desc_en": "Comfortable coastal guest room with private bathroom & shower, 32\" cable TV, air conditioning, ceiling fan, and free Wi-Fi.",
+          "desc_es": "Cómoda habitación costeña con baño privado y ducha, TV de 32\" por cable, aire acondicionado, ventilador de techo y Wi-Fi gratis.",
+          "beds_en": "1 Double Bed",
+          "beds_es": "1 Cama Doble",
+          "capacity_en": "Up to 2 guests",
+          "capacity_es": "Hasta 2 personas",
+          "priceUsd": 55,
+          "priceNio": 2014
+        },
+        {
+          "id": "ho1-junior",
+          "name_en": "Junior Suite",
+          "name_es": "Suite Junior",
+          "desc_en": "Spacious Junior Suite with lounge seating area, private bathroom, air conditioning, ceiling fan, 32\" TV, and free Wi-Fi.",
+          "desc_es": "Amplia Suite Junior con sala de estar, baño privado, aire acondicionado, ventilador de techo, TV de 32\" y Wi-Fi gratis.",
+          "beds_en": "1 Queen Bed + Sofa",
+          "beds_es": "1 Cama Queen + Sofá",
+          "capacity_en": "Up to 3 guests",
+          "capacity_es": "Hasta 3 personas"
+        },
+        {
+          "id": "ho1-double",
+          "name_en": "Double Room",
+          "name_es": "Habitación Doble",
+          "desc_en": "Generous twin-queen guest room ideal for families or small groups, with private bathroom, air conditioning, ceiling fan, and free Wi-Fi.",
+          "desc_es": "Amplia habitación ideal para familias o grupos, con baño privado, aire acondicionado, ventilador de techo y Wi-Fi gratis.",
+          "beds_en": "2 Queen Beds",
+          "beds_es": "2 Camas Queen",
+          "capacity_en": "Up to 4 guests",
+          "capacity_es": "Hasta 4 personas"
+        }
+      ],
+      "roomDescriptions_en": [
+        {
+          "name": "Standard Room",
+          "desc": "1 double bed, private bathroom with shower, 32\" cable TV, air conditioning, ceiling fan, and free Wi-Fi (max 2 guests)."
+        },
+        {
+          "name": "Junior Suite",
+          "desc": "1 Queen bed, lounge seating area, private bathroom, air conditioning, ceiling fan, and 32\" TV (max 3 guests)."
+        },
+        {
+          "name": "Double Room",
+          "desc": "2 Queen beds for families or small groups, private bathroom with shower, air conditioning, ceiling fan, and free Wi-Fi (max 4 guests)."
+        }
+      ],
+      "roomDescriptions_es": [
+        {
+          "name": "Habitación Estándar",
+          "desc": "1 cama doble, baño privado con ducha, TV de 32\" por cable, aire acondicionado, ventilador de techo y Wi-Fi gratis (máx. 2 personas)."
+        },
+        {
+          "name": "Suite Junior",
+          "desc": "1 cama Queen, sala de estar, baño privado, aire acondicionado, ventilador de techo y TV de 32\" (máx. 3 personas)."
+        },
+        {
+          "name": "Habitación Doble",
+          "desc": "2 camas Queen para familias o grupos, baño privado con ducha, aire acondicionado, ventilador de techo y Wi-Fi gratis (máx. 4 personas)."
+        }
+      ],
+      "details_en": "13 coastal rooms opposite Municipal Pier with 24h reception, complimentary breakfast (6:00–9:30 AM), snack-bar, casino & entertainment lounge, terrace & garden.",
+      "details_es": "13 habitaciones frente al Muelle Municipal con recepción 24h, desayuno incluido (6:00–9:30 AM), snack-bar, casino y salón de entretenimiento, terraza y jardín.",
+      "amenities_en": [
+        "13 Rooms",
+        "24h Reception",
+        "Free Breakfast (6:00–9:30 AM)",
+        "Snack-bar",
+        "Casino Lounge",
+        "Terrace & Garden"
+      ],
+      "amenities_es": [
+        "13 Habitaciones",
+        "Recepción 24h",
+        "Desayuno Gratis (6:00–9:30 AM)",
+        "Snack-bar",
+        "Salón Casino",
+        "Terraza y Jardín"
+      ]
+    },
+    {
+      "id": "ho-2",
+      "name": "Hotel Casa Blanca",
+      "hotelType": "Historic Lodge",
+      "town": "Bluefields",
+      "phone": "+505 8851 7740",
+      "priceUsd": 42,
+      "priceNio": 1538,
+      "priceLabel": "$42 USD / C$ 1,538",
+      "highlights": "Garden Courtyard • Wi-Fi",
+      "address_en": "Avenida Reyes, Barrio Beholden, Bluefields",
+      "address_es": "Avenida Reyes, Barrio Beholden, Bluefields",
+      "checkIn_en": "1:00 PM",
+      "checkIn_es": "1:00 PM",
+      "checkOut_en": "11:00 AM",
+      "checkOut_es": "11:00 AM",
+      "hours_en": "Check-in 1:00 PM • Reception 6 AM–11 PM",
+      "hours_es": "Check-in 1:00 PM • Recepción 6 AM–11 PM",
+      "updatedDate": "Dec 2026",
+      "featured": false,
+      "rooms": [
+        {
+          "id": "ho2-garden",
+          "name_en": "Classic Garden Room",
+          "name_es": "Habitación Clásica Jardín",
+          "desc_en": "Quiet wooden Caribbean room opening onto the tropical courtyard patio with A/C and Wi-Fi.",
+          "desc_es": "Habitación tranquila de madera caribeña con acceso al patio tropical, A/C y Wi-Fi.",
+          "beds_en": "1 Double Bed",
+          "beds_es": "1 Cama Doble",
+          "capacity_en": "Up to 2 guests",
+          "capacity_es": "Hasta 2 personas",
+          "priceUsd": 42,
+          "priceNio": 1538
+        },
+        {
+          "id": "ho2-family",
+          "name_en": "Family Suite",
+          "name_es": "Suite Familiar",
+          "desc_en": "Spacious family suite with private bath, A/C, and garden views.",
+          "desc_es": "Amplia suite familiar con baño privado, A/C y vista al jardín.",
+          "beds_en": "2 Double Beds",
+          "beds_es": "2 Camas Dobles",
+          "capacity_en": "Up to 4 guests",
+          "capacity_es": "Hasta 4 personas"
+        }
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Charming Caribbean wooden architecture with tropical garden patio & quiet family suites.",
+      "details_es": "Encantadora arquitectura caribeña de madera con patio tropical y suites familiares tranquilas.",
+      "amenities_en": [
+        "Tropical Patio",
+        "Free Wi-Fi",
+        "Family Suites",
+        "A/C Rooms"
+      ],
+      "amenities_es": [
+        "Patio Tropical",
+        "Wi-Fi Gratis",
+        "Suites Familiares",
+        "Habitaciones A/C"
+      ]
+    },
+    {
+      "id": "ho-3",
+      "name": "Paraiso Beach Hotel",
+      "hotelType": "Beachfront Resort",
+      "town": "Corn Islands",
+      "phone": "+505 8422 9105",
+      "priceUsd": 85,
+      "priceNio": 3113,
+      "priceLabel": "$85 USD / C$ 3,113",
+      "highlights": "Beachfront • Cabanas",
+      "address_en": "Brig Bay Beachfront, Big Corn Island",
+      "address_es": "Frente a Playa Brig Bay, Big Corn Island",
+      "checkIn_en": "2:00 PM",
+      "checkIn_es": "2:00 PM",
+      "checkOut_en": "11:00 AM",
+      "checkOut_es": "11:00 AM",
+      "hours_en": "Check-in 2:00 PM • Concierge 24h",
+      "hours_es": "Check-in 2:00 PM • Conserjería 24h",
+      "updatedDate": "Dec 2026",
+      "featured": true,
+      "rooms": [
+        {
+          "id": "ho3-cabana",
+          "name_en": "Oceanfront Wooden Cabana",
+          "name_es": "Cabaña de Madera Frente al Mar",
+          "desc_en": "Private beachfront wooden cabana surrounded by coconut palms steps from white sand.",
+          "desc_es": "Cabaña privada de madera frente al mar rodeada de palmeras a pasos de la arena blanca.",
+          "beds_en": "1 Queen Bed",
+          "beds_es": "1 Cama Queen",
+          "capacity_en": "Up to 2 guests",
+          "capacity_es": "Hasta 2 personas",
+          "priceUsd": 85,
+          "priceNio": 3113
+        },
+        {
+          "id": "ho3-family",
+          "name_en": "Beachfront Family Cabana",
+          "name_es": "Cabaña Familiar Frente al Mar",
+          "desc_en": "Larger coastal cabana ideal for families with shaded porch and sea breeze.",
+          "desc_es": "Cabaña costera amplia ideal para familias con terraza sombreada y brisa marina.",
+          "beds_en": "2 Queen Beds",
+          "beds_es": "2 Camas Queen",
+          "capacity_en": "Up to 4 guests",
+          "capacity_es": "Hasta 4 personas"
+        }
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Oceanfront wooden cabanas surrounded by coconut palms, white sand & crystal reef waters.",
+      "details_es": "Cabañas de madera frente al mar rodeadas de palmeras, arena blanca y arrecifes cristalinos.",
+      "amenities_en": [
+        "Oceanfront Cabanas",
+        "White Sand Beach",
+        "24h Concierge",
+        "Reef Snorkeling"
+      ],
+      "amenities_es": [
+        "Cabañas Frente al Mar",
+        "Arena Blanca",
+        "Conserjería 24h",
+        "Snorkel en Arrecife"
+      ]
+    },
+    {
+      "id": "ho-4",
+      "name": "Christina's Guest House",
+      "hotelType": "Lagoon Eco-Lodge",
+      "town": "Pearl Lagoon",
+      "phone": "+505 8671 3308",
+      "priceUsd": 35,
+      "priceNio": 1282,
+      "priceLabel": "$35 USD / C$ 1,282",
+      "highlights": "Lagoon View • Hammocks",
+      "address_en": "Waterfront Road, 150m from Pearl Lagoon Pier",
+      "address_es": "Calle Costanera, 150m del Muelle de Laguna de Perlas",
+      "checkIn_en": "12:00 PM",
+      "checkIn_es": "12:00 PM",
+      "checkOut_en": "Flexible",
+      "checkOut_es": "Flexible",
+      "hours_en": "Check-in 12:00 PM • Flexible",
+      "hours_es": "Check-in 12:00 PM • Flexible",
+      "updatedDate": "Dec 2026",
+      "featured": false,
+      "rooms": [
+        {
+          "id": "ho4-veranda",
+          "name_en": "Lagoon View Room",
+          "name_es": "Habitación Vista a la Laguna",
+          "desc_en": "Cozy Creole guesthouse room with breezy veranda hammocks and homemade breakfast options.",
+          "desc_es": "Acogedora habitación criolla con acceso a hamacas en el corredor y desayuno casero.",
+          "beds_en": "1 Double Bed",
+          "beds_es": "1 Cama Doble",
+          "capacity_en": "Up to 2 guests",
+          "capacity_es": "Hasta 2 personas",
+          "priceUsd": 35,
+          "priceNio": 1282
+        },
+        {
+          "id": "ho4-double",
+          "name_en": "Double Lagoon Room",
+          "name_es": "Habitación Doble Laguna",
+          "desc_en": "Comfortable shared room for friends or small families exploring Pearl Lagoon.",
+          "desc_es": "Habitación cómoda para amigos o familias pequeñas explorando Laguna de Perlas.",
+          "beds_en": "2 Double Beds",
+          "beds_es": "2 Camas Dobles",
+          "capacity_en": "Up to 4 guests",
+          "capacity_es": "Hasta 4 personas"
+        }
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Warm Creole hospitality with breezy veranda hammocks, homemade breakfast & boat tours.",
+      "details_es": "Hospitalidad criolla con hamacas en el corredor, desayuno casero y tours en panga.",
+      "amenities_en": [
+        "Lagoon Veranda",
+        "Hammocks",
+        "Homemade Breakfast",
+        "Panga Tours"
+      ],
+      "amenities_es": [
+        "Corredor con Vista",
+        "Hamacas",
+        "Desayuno Casero",
+        "Tours en Panga"
+      ]
+    },
+    {
+      "id": "ho-5",
+      "name": "Los Delfines Hotel & Dive Center",
+      "hotelType": "Dive Resort",
+      "town": "Corn Islands",
+      "phone": "+505 8391 6644",
+      "priceUsd": 75,
+      "priceNio": 2747,
+      "priceLabel": "$75 USD / C$ 2,747",
+      "highlights": "Pool • PADI Diving",
+      "address_en": "Southwest Bay, Big Corn Island",
+      "address_es": "Bahía Suroeste, Big Corn Island",
+      "checkIn_en": "2:00 PM",
+      "checkIn_es": "2:00 PM",
+      "checkOut_en": "11:00 AM",
+      "checkOut_es": "11:00 AM",
+      "hours_en": "Check-in 2:00 PM • 24h Front Desk",
+      "hours_es": "Check-in 2:00 PM • Recepción 24h",
+      "updatedDate": "Dec 2026",
+      "featured": false,
+      "rooms": [
+        {
+          "id": "ho5-suite",
+          "name_en": "Oceanview Suite",
+          "name_es": "Suite Vista al Mar",
+          "desc_en": "Air-conditioned suite overlooking Southwest Bay with pool & sunset pier access.",
+          "desc_es": "Suite con aire acondicionado frente a Bahía Suroeste con acceso a piscina y muelle.",
+          "beds_en": "1 Queen Bed",
+          "beds_es": "1 Cama Queen",
+          "capacity_en": "Up to 2 guests",
+          "capacity_es": "Hasta 2 personas",
+          "priceUsd": 75,
+          "priceNio": 2747
+        },
+        {
+          "id": "ho5-dive",
+          "name_en": "Diver Twin Suite",
+          "name_es": "Suite Doble para Buzos",
+          "desc_en": "Spacious suite with gear storage near the certified PADI Caribbean reef dive shop.",
+          "desc_es": "Suite amplia con espacio para equipo junto al centro de buceo PADI certificado.",
+          "beds_en": "2 Queen Beds",
+          "beds_es": "2 Camas Queen",
+          "capacity_en": "Up to 4 guests",
+          "capacity_es": "Hasta 4 personas"
+        }
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Oceanview suites with freshwater pool, sunset pier & certified Caribbean reef dive shop.",
+      "details_es": "Suites con vista al mar, piscina, muelle para el atardecer y centro de buceo certificado.",
+      "amenities_en": [
+        "Freshwater Pool",
+        "PADI Dive Shop",
+        "Sunset Pier",
+        "Oceanview Suites"
+      ],
+      "amenities_es": [
+        "Piscina",
+        "Centro de Buceo PADI",
+        "Muelle Atardecer",
+        "Suites Vista al Mar"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "re-1",
+      "name": "Pelican Bay Seafood & Rondón",
+      "cuisine": "Creole & Seafood",
+      "town": "Bluefields",
+      "phone": "+505 8712 6540",
+      "priceUsd": 12,
+      "priceNio": 440,
+      "priceLabel": "$6 – $15 USD / C$ 220 – C$ 550",
+      "serviceMode": "Dine-in, Pickup & Delivery",
+      "address_en": "Barrio Pointeen, waterfront bay view, Bluefields",
+      "address_es": "Barrio Pointeen, frente a la bahía, Bluefields",
+      "hours_en": "11:00 AM – 10:00 PM (Daily)",
+      "hours_es": "11:00 AM – 10:00 PM (Diario)",
+      "updatedDate": "Dec 2026",
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Iconic bayfront kitchen serving authentic coconut seafood rondón, garlic lobster & fresh coastal dishes.",
+      "details_es": "Restaurante frente a la bahía famoso por su rondón de mariscos con coco, langosta al ajillo y cocina costeña.",
+      "menuItems": [
+        {
+          "id": "dish-re1-1",
+          "category": "signature",
+          "name_en": "Authentic Bluefields Rondón",
+          "name_es": "Rondón Auténtico de Bluefields",
+          "desc_en": "Traditional coconut-milk stew with red snapper, crab, cassava, plantain & breadfruit.",
+          "desc_es": "Guiso tradicional en leche de coco con pargo rojo, jaiba, yuca, plátano y fruta de pan.",
+          "priceUsd": 14,
+          "photo": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re1-2",
+          "category": "signature",
+          "name_en": "Lobster in Garlic Butter",
+          "name_es": "Langosta al Ajillo",
+          "desc_en": "Grilled Caribbean spiny lobster tail glazed in garlic herb butter with coconut rice & beans.",
+          "desc_es": "Cola de langosta caribeña a la parrilla en mantequilla de ajo con rice & beans de coco.",
+          "priceUsd": 15,
+          "photo": "https://images.unsplash.com/photo-1553247407-23251ce81f59?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re1-3",
+          "category": "signature",
+          "name_en": "Coconut Rice & Beans with Fried Snapper",
+          "name_es": "Rice & Beans con Pargo Frito",
+          "desc_en": "Crispy whole red snapper served with creamy coconut rice & beans and fried plantains.",
+          "desc_es": "Pargo rojo entero frito acompañado de rice & beans cremoso de coco y tajadas maduras.",
+          "priceUsd": 11,
+          "photo": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re1-4",
+          "category": "starters",
+          "name_en": "Creole Patí & Johnny Cake",
+          "name_es": "Patí Criollo y Johnny Cake",
+          "desc_en": "Two spiced beef pastries and warm freshly baked coconut Johnny cakes.",
+          "desc_es": "Dos empanadas de carne especiada y Johnny cakes de coco recién horneados.",
+          "priceUsd": 5,
+          "photo": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re1-5",
+          "category": "drinks",
+          "name_en": "Chilled Fresh Coconut Water",
+          "name_es": "Agua de Coco Helada",
+          "desc_en": "Freshly cracked local green coconut served ice-cold with lime.",
+          "desc_es": "Coco verde recién abierto servido bien frío con un toque de limón.",
+          "priceUsd": 3,
+          "photo": "https://images.unsplash.com/photo-1525385133512-2f3bdd039054?auto=format&fit=crop&w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "re-2",
+      "name": "Chez Marcel & Creole Kitchen",
+      "cuisine": "Seafood & Creole Kitchen",
+      "town": "Bluefields",
+      "phone": "+505 8845 1920",
+      "priceUsd": 10,
+      "priceNio": 366,
+      "priceLabel": "$5 – $13 USD / C$ 185 – C$ 475",
+      "serviceMode": "Dine-in & Pickup",
+      "address_en": "Barrio Central, 1 block north of Central Park, Bluefields",
+      "address_es": "Barrio Central, 1 cuadra al norte del Parque Central, Bluefields",
+      "hours_en": "11:30 AM – 9:30 PM (Tue–Sun)",
+      "hours_es": "11:30 AM – 9:30 PM (Mar–Dom)",
+      "updatedDate": "Dec 2026",
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Beloved neighborhood bistro blending Creole spices, shrimp rundown & homemade coconut desserts.",
+      "details_es": "Clásico local que combina especias criollas, rondón de camarones y postres caseros de coco.",
+      "menuItems": [
+        {
+          "id": "dish-re2-1",
+          "category": "signature",
+          "name_en": "Creamy Coconut Shrimp Curry",
+          "name_es": "Camarones al Curry de Coco",
+          "desc_en": "Jumbo river & sea prawns simmered in mild Caribbean curry and fresh coconut milk.",
+          "desc_es": "Camarones grandes cocidos a fuego lento en curry caribeño suave y leche de coco.",
+          "priceUsd": 12,
+          "photo": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re2-2",
+          "category": "starters",
+          "name_en": "Conch Ceviche Coastal Style",
+          "name_es": "Ceviche de Caracol Costeño",
+          "desc_en": "Fresh queen conch marinated in key lime, sweet peppers, cilantro & habanero.",
+          "desc_es": "Caracol fresco marinado en limón, chiltoma dulce, culantro y chile cabro.",
+          "priceUsd": 7,
+          "photo": "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re2-3",
+          "category": "drinks",
+          "name_en": "Ginger Sorrel & Coconut Tart",
+          "name_es": "Fresco de Jamaica con Jengibre y Tarta de Coco",
+          "desc_en": "Spiced hibiscus-ginger cooler paired with sweet grated coconut tart.",
+          "desc_es": "Refresco de flor de jamaica con jengibre acompañado de tarta dulce de coco.",
+          "priceUsd": 4.5,
+          "photo": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "re-3",
+      "name": "Seva's Pearl Lagoon Grill",
+      "cuisine": "Lagoon Seafood & Creole",
+      "town": "Pearl Lagoon",
+      "phone": "+505 8490 2231",
+      "priceUsd": 8,
+      "priceNio": 293,
+      "priceLabel": "$4 – $11 USD / C$ 145 – C$ 405",
+      "serviceMode": "Breakfast, Lunch & Dinner",
+      "address_en": "Main Pier Road, Pearl Lagoon",
+      "address_es": "Calle del Muelle Principal, Laguna de Perlas",
+      "hours_en": "7:00 AM – 8:30 PM (Daily)",
+      "hours_es": "7:00 AM – 8:30 PM (Diario)",
+      "updatedDate": "Dec 2026",
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Fresh lagoon catch, homemade coconut bread, Johnny cakes & traditional Garifuna-Creole plates.",
+      "details_es": "Pesca fresca de la laguna, pan de coco casero, Johnny cakes y platos tradicionales.",
+      "menuItems": [
+        {
+          "id": "dish-re3-1",
+          "category": "signature",
+          "name_en": "Grilled Lagoon Snook & Coconut Bread",
+          "name_es": "Róbalo a la Parrilla con Pan de Coco",
+          "desc_en": "Charcoal-grilled snook fillet with warm coconut bread, rice & beans and slaw.",
+          "desc_es": "Filete de róbalo a las brasas con pan de coco tibio, rice & beans y ensalada.",
+          "priceUsd": 10,
+          "photo": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re3-2",
+          "category": "starters",
+          "name_en": "Crispy Tostones with Garlic Shrimp",
+          "name_es": "Tostones Crujientes con Camarones al Ajo",
+          "desc_en": "Double-fried green plantains topped with sautéed lagoon shrimp.",
+          "desc_es": "Plátanos verdes fritos cubiertos con camarones salteados de la laguna.",
+          "priceUsd": 6.5,
+          "photo": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re3-3",
+          "category": "drinks",
+          "name_en": "Fresh Soursop (Guanábana) Smoothie",
+          "name_es": "Batido Natural de Guanábana",
+          "desc_en": "Creamy tropical soursop blended with milk or water and a hint of nutmeg.",
+          "desc_es": "Guanábana tropical cremosa licuada con un toque de nuez moscada.",
+          "priceUsd": 3.5,
+          "photo": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "re-4",
+      "name": "Buccaneer's Lobster Shack",
+      "cuisine": "Beachfront Grill",
+      "town": "Corn Islands",
+      "phone": "+505 8399 4412",
+      "priceUsd": 13,
+      "priceNio": 476,
+      "priceLabel": "$7 – $16 USD / C$ 255 – C$ 585",
+      "serviceMode": "Lunch & Sunset Dinner",
+      "address_en": "Long Bay Beach, Big Corn Island",
+      "address_es": "Playa Long Bay, Big Corn Island",
+      "hours_en": "12:00 PM – 10:00 PM (Daily)",
+      "hours_es": "12:00 PM – 10:00 PM (Diario)",
+      "updatedDate": "Dec 2026",
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Toe-in-the-sand lobster grill, island ceviche & tropical cocktails overlooking turquoise waves.",
+      "details_es": "Parrilla de langosta en la arena, ceviche isleño y bebidas tropicales frente al mar turquesa.",
+      "menuItems": [
+        {
+          "id": "dish-re4-1",
+          "category": "signature",
+          "name_en": "Island Surf & Turf Lobster Platter",
+          "name_es": "Plato Isleño de Langosta y Camarón",
+          "desc_en": "Whole grilled Corn Island lobster with garlic shrimp skewers & coconut rice.",
+          "desc_es": "Langosta entera de Corn Island a la parrilla con brocheta de camarones y arroz con coco.",
+          "priceUsd": 16,
+          "photo": "https://images.unsplash.com/photo-1553247407-23251ce81f59?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re4-2",
+          "category": "starters",
+          "name_en": "Crab & Coconut Fritters",
+          "name_es": "Torrejas de Jaiba y Coco",
+          "desc_en": "Golden island crab cakes served with lime-cilantro dipping sauce.",
+          "desc_es": "Tortitas doradas de jaiba isleña con salsa de limón y culantro.",
+          "priceUsd": 7.5,
+          "photo": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re4-3",
+          "category": "drinks",
+          "name_en": "Coco Loco Island Cooler",
+          "name_es": "Coco Loco Isleño",
+          "desc_en": "Fresh coconut cream, pineapple juice & crushed ice served in a chilled shell.",
+          "desc_es": "Crema de coco fresca, jugo de piña y hielo frappé servido bien frío.",
+          "priceUsd": 5,
+          "photo": "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "re-5",
+      "name": "El Malecón River Grill",
+      "cuisine": "River Seafood & Grill",
+      "town": "El Rama",
+      "phone": "+505 8612 3099",
+      "priceUsd": 7,
+      "priceNio": 256,
+      "priceLabel": "$4 – $10 USD / C$ 145 – C$ 366",
+      "serviceMode": "Breakfast, Lunch & Dinner",
+      "address_en": "Malecón Fluvial, next to El Rama Main Wharf",
+      "address_es": "Malecón Fluvial, contiguo al Muelle Principal El Rama",
+      "hours_en": "5:30 AM – 9:00 PM (Daily)",
+      "hours_es": "5:30 AM – 9:00 PM (Diario)",
+      "updatedDate": "Dec 2026",
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+      "details_en": "Riverside grill right beside the pangas serving fresh river bass, churrasco & early traveler breakfasts.",
+      "details_es": "Restaurante junto al río y las pangas con guapote frito, churrasco y desayunos desde temprano.",
+      "menuItems": [
+        {
+          "id": "dish-re5-1",
+          "category": "signature",
+          "name_en": "Whole Fried Río Escondido Bass (Guapote)",
+          "name_es": "Guapote Entero Frito del Río Escondido",
+          "desc_en": "Crispy river bass topped with Creole tomato-onion sauce, gallo pinto & tostones.",
+          "desc_es": "Guapote de río crujiente con salsa criolla, gallo pinto y tostones.",
+          "priceUsd": 9.5,
+          "photo": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re5-2",
+          "category": "starters",
+          "name_en": "Nicaraguan Vigurón & Yuca",
+          "name_es": "Vigorón Nica con Yuca",
+          "desc_en": "Steamed cassava, crispy pork chicharrón and tangy cabbage-tomato salad.",
+          "desc_es": "Yuca cocida suave, chicharrón crujiente y ensalada criolla de repollo.",
+          "priceUsd": 5,
+          "photo": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "dish-re5-3",
+          "category": "drinks",
+          "name_en": "Iced Tamarind & Cacao Fresco",
+          "name_es": "Fresco de Tamarindo o Cacao Helado",
+          "desc_en": "Traditional homemade Nicaraguan cacao or tangy tamarind refresher.",
+          "desc_es": "Fresco tradicional de cacao nicaragüense con leche o tamarindo natural.",
+          "priceUsd": 2.5,
+          "photo": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80"
+        }
+      ]
+    }
+  ],
+  "multiLegRoutes": [
+    {
+      "id": "plan-mg-lci",
+      "title_en": "Managua → Little Corn Island (Overland + Sea)",
+      "title_es": "Managua → Little Corn Island (Bus + Mar)",
+      "subtitle_en": "The iconic budget adventure via Bluefields & Big Corn",
+      "subtitle_es": "La ruta económica clásica vía Bluefields y Big Corn",
+      "totalDuration": "~14h – 16h",
+      "estTotalUsd": "$27 – $34 USD",
+      "estTotalNio": "C$ 990 – 1,245",
+      "badge_en": "Most Popular",
+      "badge_es": "Más Popular",
+      "legs": [
+        {
+          "mode": "bus",
+          "corridorId": "bus-bf-mg",
+          "title_en": "1. Overnight Bus: Managua → Bluefields",
+          "title_es": "1. Bus Nocturno: Managua → Bluefields",
+          "duration": "7h – 8h",
+          "estUsd": 12,
+          "note_en": "Take the 9:00 PM / 11:00 PM bus from Mercado Mayoreo on Tue or Fri night.",
+          "note_es": "Toma el bus de las 9:00 PM / 11:00 PM en Mercado Mayoreo el martes o viernes por la noche."
+        },
+        {
+          "mode": "sea",
+          "corridorId": "bf-ci",
+          "title_en": "2. Ocean Ferry: Bluefields → Big Corn Island",
+          "title_es": "2. Ferry Marítimo: Bluefields → Big Corn Island",
+          "duration": "5h – 6h",
+          "estUsd": 8.5,
+          "note_en": "Departs Muelle Municipal Wed & Sat at 9:00 AM (buy ticket early at EPN).",
+          "note_es": "Sale del Muelle Municipal Mié y Sáb a las 9:00 AM (compra boleto temprano en EPN)."
+        },
+        {
+          "mode": "sea",
+          "corridorId": "bc-lc",
+          "title_en": "3. Public Panga: Big Corn → Little Corn",
+          "title_es": "3. Panga Pública: Big Corn → Little Corn",
+          "duration": "25 – 30m",
+          "estUsd": 10,
+          "note_en": "Catch the 4:30 PM panga from Big Corn Municipal Dock. Bring dry bags!",
+          "note_es": "Toma la panga de las 4:30 PM en el muelle de Big Corn. ¡Lleva bolsas secas!"
+        }
+      ]
+    },
+    {
+      "id": "plan-mg-bf-river",
+      "title_en": "Managua → Bluefields (Scenic River Route)",
+      "title_es": "Managua → Bluefields (Ruta Fluvial Escénica)",
+      "subtitle_en": "Bus to El Rama + rainforest panga down Río Escondido",
+      "subtitle_es": "Bus a El Rama + panga rápida por el Río Escondido",
+      "totalDuration": "~7h – 7h 30m",
+      "estTotalUsd": "$14 – $18 USD",
+      "estTotalNio": "C$ 510 – 660",
+      "badge_en": "Scenic River",
+      "badge_es": "Ruta Fluvial",
+      "legs": [
+        {
+          "mode": "bus",
+          "corridorId": "bus-er-mg",
+          "title_en": "1. Express Bus: Managua → El Rama",
+          "title_es": "1. Bus Expreso: Managua → El Rama",
+          "duration": "5h – 5h 30m",
+          "estUsd": 8,
+          "note_en": "Depart from Mercado Iván Montenegro or Mayoreo (bundled tickets available).",
+          "note_es": "Salida desde Mercado Iván Montenegro o Mayoreo (hay boletos combinados)."
+        },
+        {
+          "mode": "sea",
+          "corridorId": "bf-er",
+          "title_en": "2. River Panga: El Rama → Bluefields",
+          "title_es": "2. Panga Fluvial: El Rama → Bluefields",
+          "duration": "1h 30m – 2h",
+          "estUsd": 6,
+          "note_en": "Board fast panga at El Rama dock (+ C$ 5 municipal wharf fee).",
+          "note_es": "Aborda panga rápida en el muelle de El Rama (+ C$ 5 de muelle)."
+        }
+      ]
+    },
+    {
+      "id": "plan-mg-pl",
+      "title_en": "Managua → Pearl Lagoon (Laguna de Perlas)",
+      "title_es": "Managua → Laguna de Perlas",
+      "subtitle_en": "Direct highway coach to Bluefields + lagoon speedboat",
+      "subtitle_es": "Bus directo por carretera a Bluefields + panga por la laguna",
+      "totalDuration": "~9h – 10h",
+      "estTotalUsd": "$16 – $20 USD",
+      "estTotalNio": "C$ 585 – 730",
+      "badge_en": "Eco-Lagoon",
+      "badge_es": "Eco-Laguna",
+      "legs": [
+        {
+          "mode": "bus",
+          "corridorId": "bus-bf-mg",
+          "title_en": "1. Direct Bus: Managua → Bluefields",
+          "title_es": "1. Bus Directo: Managua → Bluefields",
+          "duration": "7h – 8h",
+          "estUsd": 12,
+          "note_en": "Direct paved highway via Nueva Guinea to Terminal Regional Bluefields.",
+          "note_es": "Carretera pavimentada directa vía Nueva Guinea hasta Terminal Regional Bluefields."
+        },
+        {
+          "mode": "sea",
+          "corridorId": "bf-pl",
+          "title_en": "2. Lagoon Panga: Bluefields → Pearl Lagoon",
+          "title_es": "2. Panga: Bluefields → Laguna de Perlas",
+          "duration": "1h – 1h 30m",
+          "estUsd": 7,
+          "note_en": "Public pangas depart Muelle Municipal at 8:00 AM, 11:00 AM & 3:00 PM.",
+          "note_es": "Pangas públicas salen del Muelle Municipal a las 8:00 AM, 11:00 AM y 3:00 PM."
+        }
+      ]
+    }
+  ]
+}
