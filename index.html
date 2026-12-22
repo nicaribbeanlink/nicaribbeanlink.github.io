@@ -1,367 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nicaribbean Link — Travel Nicaragua’s South Caribbean Coast</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Nicaribbean Link | Nicaragua’s South Caribbean Coast</title>
     <meta
       name="description"
-      content="Offline-first sea, lagoon, river, and coastal highway travel companion for Nicaragua’s South Caribbean Coast: Bluefields, Corn Islands, Pearl Lagoon, El Rama, DRG & La Cruz."
+      content="Explore Nicaragua’s Corn Islands, Bluefields and Pearl Lagoon. Compare ferry, panga, river and bus routes, fares and operator contacts."
     />
-    <meta property="og:title" content="Nicaribbean Link — Travel Nicaragua’s South Caribbean Coast" />
     <meta
-      property="og:description"
-      content="Discover confirmed sea ferries, island pangas, river routes, and coastal buses across Costa Caribe Sur—even without mobile signal."
+      property="og:title"
+      content="Nicaribbean Link | Nicaragua’s South Caribbean Coast"
     />
-    <meta property="og:image" content="./icons/icon-512.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
-    <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nicaribbeanlink.github.io/" />
+    <meta
+      property="og:image"
+      content="https://nicaribbeanlink.github.io/images/panga-little-corn.webp"
+    />
+    <link rel="icon" href="./assets/brand/nicaribbean-link-logo.png" />
+    <link
+      rel="apple-touch-icon"
+      href="./assets/brand/nicaribbean-link-logo.png"
+    />
+    <link rel="preload" as="image" href="./images/voyage/coast.webp" />
   </head>
   <body>
-    <header class="header" id="siteHeader">
-      <div class="container nav">
-        <a href="#top" class="brand">
-          <img src="./icons/icon-192.png" alt="Nicaribbean Link" />
-          <div>
-            <span class="brand-name">Nicaribbean Link</span>
-            <span class="brand-region" data-i18n="brandRegion">South Caribbean, Nicaragua</span>
-          </div>
-        </a>
-        <nav class="nav-menu">
-          <a href="#journeys" data-i18n="navJourneys">Destinations</a>
-          <a href="#experiences" data-i18n="navGallery">The Coast</a>
-          <a href="#app" data-i18n="navApp">Travel Companion</a>
-          <a href="#hospitality" data-i18n="navPartners">Partner Inquiries</a>
-          <a href="#privacy" data-i18n="navPrivacy">Privacy &amp; Support</a>
+    <a class="skip" href="#journeys">Skip to destinations / Ir a destinos</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#voyage"
+          ><img
+            class="logo"
+            alt=""
+            src="./assets/brand/nicaribbean-link-logo.png"
+          />Nicaribbean Link</a
+        >
+        <nav id="nav">
+          <a href="#voyage" data-pair="Home|Inicio"></a>
+          <a href="#experiences" data-pair="Explore|Explorar"></a>
+          <a href="#leg-sea" data-pair="Sea routes|Por mar"></a>
+          <a href="#leg-river" data-pair="Rivers|Por río"></a>
+          <a href="#leg-bus" data-pair="Land routes|Por tierra"></a>
+          <a href="#journeys" data-i18n="navJourneys"></a>
+          <a href="#about" data-pair="About|Nosotros"></a>
         </nav>
-        <div class="nav-right">
-          <div class="lang-pill" role="group" aria-label="Language toggle">
-            <button class="lang-btn active" data-lang="en">EN</button>
-            <button class="lang-btn" data-lang="es">ES</button>
-          </div>
+        <div class="tools">
+          <button id="language">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <ellipse cx="12" cy="12" rx="4" ry="10" />
+              <path d="M2 12h20" /></svg
+            ><span>ES</span>
+          </button>
+          <a class="pill" href="#app"
+            ><svg viewBox="0 0 24 24">
+              <rect x="5" y="2" width="14" height="20" rx="3" />
+              <path d="M10 18h4" /></svg
+            ><span data-pair="Get the app|Ver app"></span
+          ></a>
+          <button
+            id="menu"
+            aria-expanded="false"
+            aria-controls="nav"
+            aria-label="Menu"
+          >
+            <svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20" /></svg>
+          </button>
         </div>
       </div>
     </header>
 
-    <main id="top">
-      <!-- Hero -->
-      <section class="hero">
-        <div class="hero-slides" id="heroSlides">
-          <div class="hero-slide active" style="background-image: url('./images/panga-little-corn.jpg')"></div>
-          <div class="hero-slide" style="background-image: url('./images/ferry-corn-island.jpg')"></div>
-          <div class="hero-slide" style="background-image: url('./images/pier-bluefields-lagoon.jpg')"></div>
+    <div class="story">
+    <main>
+      <div id="voyage">
+        <section id="top">
+        <div class="film" aria-hidden="true">
+          <img
+            class="water"
+            src="./images/voyage/coast.webp"
+            fetchpriority="high"
+            alt=""
+          />
+          <img
+            class="taxi"
+            src="./images/voyage/panga.webp"
+            fetchpriority="high"
+            alt=""
+          />
+          <canvas></canvas>
         </div>
-        <div class="hero-scrim"></div>
-        <div class="container hero-content">
-          <div class="hero-kicker">
-            <span class="line"></span>
-            <span data-i18n="heroKicker">Costa Caribe Sur • Sea, Lagoon &amp; Coast</span>
-            <span class="line"></span>
-          </div>
-          <h1 class="serif" data-i18n="heroTitle">Cross the lagoon. Chase turquoise horizons.</h1>
-          <p class="hero-desc" data-i18n="heroDesc">
-            From early-morning wooden piers in Bluefields to palm-fringed coral reefs on Little Corn Island—discover real sea pangas, ocean ferries, river boats, and coastal buses in one effortless offline travel companion.
-          </p>
-          <div class="hero-cta">
-            <a href="#journeys" class="btn btn-sun" data-i18n="ctaExplore">Explore the Journeys</a>
-            <a href="#app" class="btn btn-glass" data-i18n="ctaApp">Meet Nicaribbean Link</a>
-          </div>
-          <div class="hero-caption-box" role="region" aria-label="Featured Caribbean scenes">
-            <div class="caption-thumb">
-              <img id="heroThumb" src="./images/panga-little-corn.jpg" alt="" />
+
+          <div class="wrap intro">
+            <div
+              class="label"
+              data-pair="Nicaragua’s South Caribbean|Caribe Sur de Nicaragua"
+            ></div>
+            <h1>
+              <span data-pair="Discover the|Descubre el">Discover the</span
+              ><br /><em data-pair="Caribbean.|Caribe.">Caribbean.</em
+              ><span
+                class="way"
+                data-pair="Find Your Way.|Encuentra tu camino."
+              ></span>
+            </h1>
+            <p
+              data-pair="Find your way from Bluefields to the Corn Islands with local ferry, panga and bus routes in one place.|Viaja de Bluefields a las Islas del Maíz con rutas de ferry, panga y bus en un solo lugar."
+            ></p>
+            <div class="actions">
+              <a class="pill" href="#journeys"
+                ><span
+                  data-pair="Explore destinations|Explorar destinos"
+                ></span>
+                <span aria-hidden="true">→</span></a
+              ><a class="pill ghost" href="#routes" data-mode="all"
+                ><svg viewBox="0 0 24 24">
+                  <circle cx="5" cy="18" r="3" />
+                  <circle cx="19" cy="6" r="3" />
+                  <path d="M8 18h9a3 3 0 0 0 0-6H7a3 3 0 0 1 0-6h9" /></svg
+                ><span data-pair="View routes|Ver rutas"></span
+              ></a>
             </div>
-            <div class="caption-meta">
-              <div class="caption-step" data-i18n="capEyebrow">Now Viewing</div>
-              <div class="caption-place" id="heroPlace">Little Corn Island Crossing • Caribbean Sea</div>
-            </div>
-            <span class="caption-divider" aria-hidden="true"></span>
-            <div class="slide-dots" role="tablist" aria-label="Scene selector">
-              <button class="slide-dot active" data-slide="0" aria-label="Slide 1">01</button>
-              <button class="slide-dot" data-slide="1" aria-label="Slide 2">02</button>
-              <button class="slide-dot" data-slide="2" aria-label="Slide 3">03</button>
-            </div>
           </div>
+          <div class="wrap embark">
+            <a
+              href="#caribbean"
+              data-pair="↓  Scroll to set sail|↓  Desliza para zarpar"
+            ></a
+            >
+          </div>
+        </section>
+        <div id="caribbean"><section id="routes">
+          <div class="wrap pad">
+            <div
+              class="label"
+              data-pair="Bluefields · Nicaragua &nbsp; / &nbsp; Travel planner|Bluefields · Nicaragua &nbsp; / &nbsp; Planifica tu viaje"
+            ></div>
+            <h2 data-pair="Find your route|Encuentra tu ruta"></h2>
+            <p
+              data-pair="Confirm fares and departure times with the operator before you travel.|Confirma tarifas y horarios con el operador antes de viajar."
+            ></p>
+            <div id="filters"></div>
+            <p class="hint" data-pair="Select a route for fares, schedules and contacts.|Selecciona una ruta para ver tarifas, horarios y contactos."></p>
+            <div id="list" aria-live="polite"></div>
+          </div>
+        </section>
         </div>
-      </section>
+        <section id="journeys" class="wrap pad">
+          <div class="label" data-i18n="navJourneys"></div>
+          <h2 data-pair="Where will you go?|¿Adónde quieres ir?"></h2>
+          <div id="cards"></div>
+        </section>
+        <section id="experiences" class="wrap pad">
+          <div class="label" data-i18n="navGallery"></div>
+          <h2 data-pair="Life along the coast|La vida en la costa"></h2>
+          <div class="photos">
+            <div id="slides"></div>
+            <div class="wrap bottom">
+              <div class="controls">
+                <button id="prev">←</button><button id="next">→</button
+                ><b id="num"></b><i></i>03
+              </div>
 
-      <!-- Destination Story Switcher -->
-      <section id="journeys">
-        <div class="container">
-          <div class="eyebrow" data-i18n="jEyebrow">Where the Coast Calls You</div>
-          <h2 class="section-title serif" data-i18n="jTitle">Four unforgettable ways through Nicaragua’s Caribbean</h2>
-          <p class="section-lead" data-i18n="jLead">
-            Choose a corner of the South Caribbean to explore verified sea crossings, overland buses, and regional routes—always marked honestly so you travel prepared.
-          </p>
-
-          <div class="dest-tabs">
-            <button class="dest-tab active" data-dest="islands" data-i18n="d1">Corn Islands</button>
-            <button class="dest-tab" data-dest="lagoon" data-i18n="d2">Bluefields &amp; Pearl Lagoon</button>
-            <button class="dest-tab" data-dest="highway" data-i18n="d3">Managua ↔ Coast Link</button>
-            <button class="dest-tab" data-dest="rivers" data-i18n="d4">DRG &amp; La Cruz Rivers</button>
-          </div>
-
-          <div class="journey-stage" id="journeyStage"></div>
-        </div>
-      </section>
-
-      <!-- Atmospheric Mosaic -->
-      <section class="mosaic-section" id="experiences">
-        <div class="container">
-          <div class="eyebrow" data-i18n="mEyebrow">Authentic Visual Journey</div>
-          <h2 class="section-title serif" data-i18n="mTitle">Every departure tells a story of water, sky, and community</h2>
-          <div class="mosaic-grid">
-            <article class="m-card span-7">
-              <img src="./images/pier-bluefields-lagoon.jpg" alt="Bluefields Municipal Pier" loading="lazy" />
-              <div class="m-overlay">
-                <small data-i18n="m1k">Dawn Departure</small>
-                <strong data-i18n="m1t">Bluefields Municipal Pier — Gateway to the Archipelago</strong>
+              <div class="place">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" /></svg
+                ><span id="location" aria-live="polite"></span>
               </div>
-            </article>
-            <article class="m-card span-5">
-              <img src="./images/river-escondido-panga.jpg" alt="Rio Escondido panga" loading="lazy" />
-              <div class="m-overlay">
-                <small data-i18n="m2k">Emerald Waterways</small>
-                <strong data-i18n="m2t">Following the Río Escondido from El Rama to the Bay</strong>
-              </div>
-            </article>
-            <article class="m-card span-4">
-              <img src="./images/ferry-corn-island.jpg" alt="Ocean ferry to Corn Island" loading="lazy" />
-              <div class="m-overlay">
-                <small data-i18n="m3k">Open Sea Crossing</small>
-                <strong data-i18n="m3t">Sailing toward Big Corn Island</strong>
-              </div>
-            </article>
-            <article class="m-card span-4">
-              <img src="./images/bus-yutong-highway.jpg" alt="Coastal highway bus" loading="lazy" />
-              <div class="m-overlay">
-                <small data-i18n="m4k">Across the Cordillera</small>
-                <strong data-i18n="m4t">Direct Highway Coaches from Managua</strong>
-              </div>
-            </article>
-            <article class="m-card span-4">
-              <img src="./images/bus-regional-terminal.jpg" alt="Regional bus terminal" loading="lazy" />
-              <div class="m-overlay">
-                <small data-i18n="m5k">Local Rhythm</small>
-                <strong data-i18n="m5t">Nueva Guinea, Kukra Hill &amp; Lagoon Terminals</strong>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- App Experience -->
-      <section id="app">
-        <div class="container app-grid">
-          <div class="phone-stage">
-            <div class="real-phone-frame" aria-label="Nicaribbean Link on Android">
-              <span class="phone-btn phone-btn-vol-up"></span>
-              <span class="phone-btn phone-btn-vol-dn"></span>
-              <span class="phone-btn phone-btn-power"></span>
-              <div class="phone-bezel">
-                <div class="phone-speaker"></div>
-                <div class="phone-screen-viewport">
-                  <img id="phoneScreenImg" src="./images/app-screen-sea.png" alt="Nicaribbean Link on Android" />
-                  <div class="phone-glare"></div>
-                </div>
-              </div>
-            </div>
-            <div class="sim-switch" role="tablist" aria-label="App screen selector">
-              <button class="sim-btn active" data-sim="sea" data-i18n="simSea">By Sea</button>
-              <button class="sim-btn" data-sim="bus" data-i18n="simBus">Buses</button>
-              <button class="sim-btn" data-sim="detail" data-i18n="simDetail">Vessel Details</button>
-            </div>
-            <div class="phone-screen-caption" id="phoneScreenCaption">
-              By Sea Corridors • Real screen captured on OnePlus 15
             </div>
           </div>
-
-          <div>
-            <div class="eyebrow" data-i18n="appEyebrow">Designed for Real Coast Travel</div>
-            <h2 class="section-title serif" data-i18n="appTitle">
-              Confidence in your pocket, long after cell bars disappear.
-            </h2>
-            <p class="section-lead" data-i18n="appLead">
-              Coast travel shouldn’t depend on guesswork or weak mobile signal. Nicaribbean Link keeps confirmed operators, pier notes, dual-currency fares, and connecting itineraries ready on your phone whenever you need them.
-            </p>
-
-            <div class="benefit-list">
-              <div class="benefit">
-                <div class="benefit-num">01</div>
-                <div>
-                  <h4 data-i18n="b1t">Always Ready Without Signal</h4>
-                  <p data-i18n="b1p">
-                    Automatically saves updated routes, fares, and favorites locally so you can check departures out on the lagoon or open sea.
-                  </p>
-                </div>
-              </div>
-              <div class="benefit">
-                <div class="benefit-num">02</div>
-                <div>
-                  <h4 data-i18n="b2t">Both Currencies, Zero Surprises</h4>
-                  <p data-i18n="b2p">
-                    Switch seamlessly between English &amp; Spanish with clear USD and Córdobas (NIO) pricing and direct phone/WhatsApp contacts.
-                  </p>
-                </div>
-              </div>
-              <div class="benefit">
-                <div class="benefit-num">03</div>
-                <div>
-                  <h4 data-i18n="b3t">No Accounts. No Tracking.</h4>
-                  <p data-i18n="b3p">
-                    Open the app and start planning immediately—no sign-ups, no GPS tracking, no camera or contacts permissions.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="play-status-pill">
-              <span class="play-dot"></span>
-              <span data-i18n="playBadge">Android Release Preparing for Google Play • com.nicacaribbean.guide</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Hospitality Coming Soon & Privacy Compliance -->
-      <section id="hospitality" style="padding-top: 2rem">
-        <div class="container">
-          <div class="hospitality-wrap">
+          <div id="gallery"></div>
+        </section>
+        <section id="app">
+          <div class="wrap pad split">
             <div>
-              <div class="hero-kicker" style="margin-bottom: 0.55rem">
-                <span class="line"></span>
-                <span data-i18n="hospKick">Hotels &amp; Island Cuisine • Coming Soon</span>
+              <div class="brand">
+                <img
+                  class="logo"
+                  src="./assets/brand/nicaribbean-link-logo.png"
+                  alt=""
+                />Nicaribbean Link
               </div>
               <h2
-                class="serif"
-                style="font-size: clamp(1.7rem, 3vw, 2.45rem); line-height: 1.12; margin-bottom: 0.75rem"
-                data-i18n="hospTitle"
-              >
-                Curating authentic places to stay and savor the Caribbean.
-              </h2>
-              <p style="color: rgba(255, 255, 255, 0.86); max-width: 56ch" data-i18n="hospBody">
-                Hotels and local restaurants inside Nicaribbean Link are currently in curated onboarding—every property is personally verified before going live. Own a hotel, lodge, or kitchen on the coast? Let’s talk.
-              </p>
+                data-pair="Take the coast offline.|La costa sin conexión."
+              ></h2>
+              <div id="benefits"></div>
+              <div id="play"></div>
             </div>
-            <div class="hospitality-cta">
-              <a
-                class="btn btn-sun"
-                href="https://wa.me/50584350255"
-                target="_blank"
-                rel="noopener"
-                data-i18n="hospBtn"
-                >Partner Inquiry on WhatsApp</a
-              >
+            <div class="preview">
+              <div class="phone">
+                <img
+                  id="screen"
+                  width="640"
+                  height="1395"
+                  loading="lazy"
+                  alt=""
+                />
+              </div>
+              <div id="switch"></div>
+              <small id="caption"></small>
             </div>
           </div>
-
-          <div class="privacy-drawer" id="privacy">
-            <div class="eyebrow" style="margin-bottom: 0.35rem" data-i18n="privEyebrow">
-              Privacy Policy &amp; Google Play Compliance
-            </div>
-            <h3 class="serif" style="font-size: 1.5rem; color: var(--abyss)" data-i18n="privTitle">
-              Traveler Privacy &amp; Official Support
-            </h3>
-            <div class="privacy-cols">
-              <div>
-                <p style="margin-bottom: 0.65rem">
-                  <strong data-i18n="privIntroPrefix">Nicaribbean Link</strong>
-                  (<code>com.nicacaribbean.guide</code>)
-                  <span data-i18n="privIntroSuffix"
-                    >is an offline-first public travel guide built without user accounts, ad trackers, or background data harvesting.</span
-                  >
-                </p>
-                <ul>
-                  <li data-i18n="priv1">
-                    Local-Only Saves: Favorites, language, and theme preferences remain strictly on your device (IndexedDB / localStorage).
-                  </li>
-                  <li data-i18n="priv2">
-                    Minimal Permissions: Android requests only INTERNET access for HTTPS directory updates—zero GPS, camera, microphone, or contacts access.
-                  </li>
-                  <li data-i18n="priv3">
-                    Voluntary Contact: Operator phone/WhatsApp buttons and business inquiries open only when tapped by you.
-                  </li>
-                </ul>
-                <a class="privacy-link-inline" href="./privacy-policy.html" data-i18n="privFullLink"
-                  >Open Full Dedicated Privacy Policy Page →</a
-                >
-              </div>
-              <div
-                id="support"
-                style="
-                  background: var(--sand);
-                  border: 1px solid var(--sand-border);
-                  border-radius: 16px;
-                  padding: 1.25rem;
-                "
+        </section>
+      </div>
+      <section class="wrap pad" id="about">
+        <div class="label" data-pair="About us|Nosotros"></div>
+        <h2>Nicaribbean Link</h2>
+        <p data-i18n="footDesc"></p>
+        <div class="split">
+          <div id="hospitality">
+            <h3 data-i18n="navPartners"></h3>
+            <p data-i18n="hospBody"></p>
+            <a href="https://wa.me/50584350255" data-i18n="hospBtn"></a>
+          </div>
+          <div id="privacy">
+            <h3 data-i18n="navPrivacy"></h3>
+            <details>
+              <summary data-i18n="footData"></summary>
+              <p data-i18n="priv1"></p>
+              <p data-i18n="priv2"></p>
+              <p data-i18n="priv3"></p>
+            </details>
+            <a href="./privacy-policy.html" data-i18n="privFullLink"></a>
+            <p id="support">
+              <a href="mailto:nicaribbeanlink@gmail.com"
+                >nicaribbeanlink@gmail.com</a
+              ><br /><a href="https://wa.me/50584350255"
+                >WhatsApp +505 8435 0255</a
               >
-                <strong style="color: var(--abyss); display: block; margin-bottom: 0.45rem" data-i18n="supHead"
-                  >Official Support &amp; Play Store Info</strong
-                >
-                <p style="margin-bottom: 0.4rem">
-                  <strong data-i18n="supEmailLbl">Support Email:</strong>
-                  <a
-                    href="mailto:nicaribbeanlink@gmail.com"
-                    style="color: var(--lagoon-deep); font-weight: 600; text-decoration: none"
-                    ><code>nicaribbeanlink@gmail.com</code></a
-                  >
-                </p>
-                <p style="margin-bottom: 0.4rem">
-                  <strong data-i18n="supWaLbl">Business Verification WhatsApp:</strong>
-                  <code>+505 8435-0255</code>
-                </p>
-                <p>
-                  <strong data-i18n="supScopeLbl">Region:</strong> Bluefields &amp; Costa Caribe Sur, Nicaragua
-                </p>
-              </div>
-            </div>
+            </p>
           </div>
         </div>
       </section>
     </main>
-
     <footer>
-      <div class="container">
-        <div class="footer-grid">
-          <div>
-            <div style="display: flex; align-items: center; gap: 0.65rem; margin-bottom: 0.75rem">
-              <img
-                src="./icons/icon-192.png"
-                alt="Nicaribbean Link"
-                style="width: 36px; height: 36px; border-radius: 10px; object-fit: cover"
-              />
-              <strong style="color: #fff; font-size: 1.05rem">Nicaribbean Link</strong>
-            </div>
-            <p style="font-size: 0.88rem; max-width: 38ch" data-i18n="footDesc">
-              Your offline-first guide to sea crossings, lagoon corridors, and overland buses across Nicaragua’s South Caribbean Coast.
-            </p>
-          </div>
-          <div>
-            <h4 data-i18n="footCol1">Explore</h4>
-            <ul class="footer-links">
-              <li><a href="#journeys" data-i18n="navJourneys">Destinations</a></li>
-              <li><a href="#experiences" data-i18n="navGallery">The Coast</a></li>
-              <li><a href="#app" data-i18n="navApp">Travel Companion</a></li>
-              <li><a href="#hospitality" data-i18n="navPartners">Partner Inquiries</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 data-i18n="footCol2">Play &amp; Trust</h4>
-            <ul class="footer-links">
-              <li><a href="./privacy-policy.html" data-i18n="footFullPriv">Full Privacy Policy (HTTPS)</a></li>
-              <li><a href="#support" data-i18n="footData">Data Safety Summary</a></li>
-              <li><a href="mailto:nicaribbeanlink@gmail.com">nicaribbeanlink@gmail.com</a></li>
-              <li><a href="https://wa.me/50584350255" target="_blank" rel="noopener">WhatsApp +505 8435-0255</a></li>
-            </ul>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <span>&copy; 2026 Nicaribbean Link &bull; Costa Caribe Sur, Nicaragua</span>
-          <span data-i18n="footRight">Official Nicaribbean Link Website</span>
-        </div>
+      <div class="wrap">
+        <a class="brand" href="#voyage"
+          ><img
+            class="logo"
+            src="./assets/brand/nicaribbean-link-logo.png"
+            alt=""
+          />Nicaribbean Link</a
+        ><a href="#journeys" data-i18n="navJourneys"></a
+        ><a href="#experiences" data-i18n="navGallery"></a
+        ><a href="#app" data-i18n="navApp"></a
+        ><a href="#hospitality" data-i18n="navPartners"></a
+        ><a href="#privacy" data-i18n="navPrivacy"></a>
       </div>
     </footer>
-
+    </div>
+    <dialog aria-labelledby="detailTitle">
+      <button id="close" autofocus>×</button>
+      <div id="detail"></div>
+    </dialog>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
