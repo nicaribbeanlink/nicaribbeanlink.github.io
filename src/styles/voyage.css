@@ -1,0 +1,221 @@
+/* The rendered water and panga are confined to the opening scene. */
+:root {
+  --gutter: max(5.5vw, env(safe-area-inset-left), env(safe-area-inset-right));
+  --headroom: calc(82px + env(safe-area-inset-top));
+  scroll-padding-top: var(--headroom);
+  --sand:#faf6eb;
+  background:var(--sand);
+}
+body { background: transparent; }
+.film {
+  position: absolute;
+  z-index:-1;
+  inset: 0;
+  height:100%;
+  pointer-events: none;
+  overflow: hidden;
+  background: #006571;
+}
+.film canvas,
+.water,
+.film:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.film canvas,
+.ready .taxi,
+.ready .water {
+  visibility: hidden;
+}
+.ready canvas {
+  visibility: visible;
+}
+.taxi {
+  position: absolute;
+  left: 53%;
+  top: 54%;
+  width: 26%;
+  height: auto;
+}
+
+.film:after {
+  content: "";
+  background:
+    linear-gradient(180deg,#002334a6,transparent 21%,transparent 78%,#00262fa8),
+    linear-gradient(90deg,#002534e6,#0029368c 34%,transparent 63%);
+}
+.story { position:relative; }
+header { padding-top: env(safe-area-inset-top); }
+header.solid {
+  background: linear-gradient(#022731e0, #0227318f);
+  backdrop-filter: blur(12px);
+}
+header .bar { width: calc(100% - 2 * var(--gutter)); }
+header.open { background: var(--ink); }
+#nav a { white-space: nowrap; }
+#nav { gap: clamp(12px, 1.55vw, 30px); }
+.tools a.active { box-shadow: 0 0 0 2px var(--sun); }
+#top {
+  background: transparent;
+  min-height: 100svh;
+  padding: 0 var(--gutter);
+}
+#top .intro, .embark {
+  width: 100%;
+  max-width: none;
+}
+#top .intro { padding: calc(var(--headroom) + 4vh) 0 5vh; margin: auto 0; }
+#top .label, #top h1, #top p, #top .actions { max-width: 48vw; }
+#top h1 { font-size: clamp(55px, min(7.4vw, 12.4vh), 138px); }
+#top p { max-width: min(43vw,490px); }
+#top .actions { flex-wrap: wrap; }
+.way {
+  display: block;
+  font-style: normal;
+  font-size: 0.57em;
+  line-height: 1.2;
+  margin-top: 0.23em;
+  letter-spacing: -0.04em;
+}
+.embark {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 0 0 max(48px,6vw);
+  margin-block: 0;
+  color: white;
+  letter-spacing: 2px;
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 600;
+  white-space: normal;
+  flex-wrap: wrap;
+  gap: 6px 32px;
+}
+.embark a {
+  text-decoration: none;
+  padding: 14px 0;
+}
+
+/* A common shoreline between photos and reading surfaces. */
+#top:after, #leg-river .chapter:before, #leg-river .chapter:after {
+  content:""; position:absolute; left:0; bottom:-1px; width:100%; height:clamp(32px,6vw,112px);
+  background:var(--sand); pointer-events:none;
+  clip-path:polygon(0 53%,10% 68%,20% 76%,30% 75%,40% 63%,50% 46%,60% 30%,70% 19%,80% 14%,90% 19%,100% 34%,100% 100%,0 100%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 52 Q310 99 740 45 T1440 42 V90 H0Z'/%3E%3C/svg%3E") center/100% 100%;
+}
+@supports(mask-image:linear-gradient(red,blue)) {
+  #top:after,#leg-river .chapter:before,#leg-river .chapter:after {clip-path:none}
+}
+#leg-river .chapter:before {top:-1px;transform:rotate(180deg)}
+#nav {gap:1.3vw}
+#routes { background:var(--sand); overflow:clip; }
+#routes .wrap {padding-block:clamp(40px,5vw,86px)}
+#routes .hint {font-size:15px;color:#416261}
+#filters {margin:24px 0 12px}
+.leg {display:grid;grid-template-columns:1fr 1fr;gap:0 6%;margin-top:42px;align-items:start}
+.leg+.leg {margin-top:clamp(55px,7vw,116px)}
+.chapter h3 {font:normal clamp(44px,5vw,80px)/1.02 Georgia;letter-spacing:-.055em;margin:18px 0 30px;text-wrap:balance}
+.chapter em {color:#077873}
+.landscape {grid-column:2;grid-row:1/3;position:sticky;top:calc(var(--headroom) + 16px);align-self:start}
+.landscape img {width:100%;height:clamp(320px,33vw,540px);object-fit:cover;border-radius:105px 14px 14px 14px}
+.landscape span {position:absolute;right:20px;bottom:20px;font-size:23px;background:var(--sand);border-radius:50%;width:48px;line-height:48px}
+.landscape:hover span {background:var(--sun)}
+#leg-bus .landscape {grid-column:1}
+#leg-bus .landscape img {border-radius:14px 105px 14px 14px}
+#leg-river {display:block}
+#leg-river .chapter {
+  position:relative;color:white;padding:clamp(82px,10vw,185px) max(6vw,calc((100vw - 1440px)/2));
+  margin:0 calc(50% - 50vw) 36px;
+  background:linear-gradient(90deg,#022e32ed,transparent 92%),url('/images/voyage/river.webp') center/cover;
+}
+#leg-river em {color:#ffbe80}
+#leg-river .rows,#routes[data-filter=plans] #list {max-width:940px;margin:30px auto 0}
+.rows,.chapter,.split>div,.inside,summary>span {min-width:0;overflow-wrap:anywhere}
+[data-route]>summary {display:grid;grid-template-columns:minmax(0,1fr) 30px;gap:3px 12px;font-size:18px;padding:16px 0}
+[data-route]>summary:after {grid-area:1/2/3;margin:0;text-align:center;color:var(--sea)}
+[data-route]>summary:hover,.more:hover,figure button:hover {color:#007375}
+[data-route][open]>summary:after {content:"−"}
+[data-route]:not([open])>summary:after {content:"+"}
+.fare {color:#34615e;text-align:left;margin:0;font-size:14px}
+.info {max-width:none;line-height:1.5}
+.info article {padding:clamp(14px,1.6vw,24px);background:#fff;border:1px solid #d6e1d9;border-radius:16px;margin:14px 0 0}
+.info h4 {margin:0 0 3px;line-height:1.3}
+.info small {color:#3c6161;font-size:14px}
+.cost {color:var(--sea);font-weight:700;font-size:20px;margin:12px 0 0}
+dl {display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 14px;font-size:15px}
+dt {font-weight:600} dd {margin:0}
+.info ul {padding-left:20px}
+.contacts {display:flex;flex-wrap:wrap;gap:8px}
+.contacts a {border-radius:28px;padding:10px 15px;background:#e1f3ee;text-decoration:none;font-size:14px}
+.contacts a:last-child {background:var(--sea);color:white}
+.more {color:var(--sea);margin-top:14px;padding:10px 0 4px;text-align:left;font-weight:600}
+.more:after {content:" ＋"} .more[aria-expanded=true]:after {content:" −"}
+dialog {background:var(--sand);overscroll-behavior:contain}
+#close {z-index:1;box-shadow:0 2px 14px #00272d33}
+.inside h2 {font-size:clamp(32px,4vw,48px);margin:0 0 16px}
+.inside h3 {margin-bottom:12px}
+#journeys,#experiences {padding-top:clamp(40px,5vw,80px);border-top:1px solid #163d4226}
+#cards button {height:clamp(240px,25vw,370px)}
+#cards span {overflow-wrap:anywhere;min-width:0}
+.photos {position:relative;isolation:isolate;overflow:hidden;height:clamp(300px,36vw,560px);display:flex;align-items:end;border-radius:18px;background:var(--ink);margin-bottom:24px}
+.photos .bottom {color:white;padding:22px;width:100%}
+.photos #slides:after {background:linear-gradient(transparent 40%,#01242ced)}
+figure button {text-align:left;width:100%}
+figure span {display:block;padding:10px 0;font-size:15px}
+#app {background:linear-gradient(90deg,#03282fee,#07253177),url('/images/voyage/dusk.webp') center/cover}
+#app .preview {background:transparent;color:white;padding:0}
+#switch button {border-color:white;background:#07313999}
+#switch [aria-pressed=true] {color:var(--ink);background:var(--sand)}
+#screen {width:100%;height:auto}
+#about {overflow-wrap:anywhere}
+:root.catalog-loading {overflow-anchor:none}
+@media(max-width:1180px){
+ #nav {gap:2px}
+ .actions{gap:8px}.actions .pill{font-size:13px;padding-inline:15px}
+}
+@media(max-width:900px){
+ header .bar,header.solid .bar {min-height:72px;border:0}
+ #top h1{font-size:7vw}
+ #top p{font-size:16px}
+ #top .actions{margin-top:18px}
+ .leg {display:flex;flex-direction:column}
+ .landscape {position:relative;top:auto;width:100%;margin:0 0 22px}
+ .landscape img {height:clamp(180px,50vw,370px);border-radius:60px 12px 12px 12px}
+ .rows {width:100%}
+ #filters button {padding-inline:13px}
+ .photos .bottom {display:grid;gap:10px;padding:14px}
+ .photos .place {max-width:100%}
+ #cards button {padding:20px}
+ .split {gap:28px}
+}
+@media(max-width:900px) and (orientation:portrait) {
+ #top .intro {padding:45svh 0 24px;margin:0}
+ #top h1,#top .label,#top p,#top .actions {max-width:100%}
+ #top h1 {font-size:clamp(41px,min(13vw,7svh),76px);margin:14px 0}
+ .film {height:100svh}
+ #top {background:#022d38}
+ .film:after {background:linear-gradient(#002333b8,transparent 20%,transparent 38%,#022d38aa 51%,#022d38 100%)}
+ .taxi {left:10%;top:24%;width:54%}
+ .embark {padding-bottom:42px;font-size:10px}
+}
+@media(max-width:900px) and (orientation:landscape){
+ :root {--headroom:calc(64px + env(safe-area-inset-top))}
+ header .bar,header.solid .bar {min-height:56px}
+ header .logo {width:46px;height:46px}
+ .open nav {max-height:calc(100svh - 56px);grid-template-columns:1fr 1fr}
+ #top h1 {font-size:6.6vw;margin:10px 0}
+ #top p {font-size:14px}
+}
+@media(max-width:520px){
+ .bar .brand {min-width:0;white-space:normal;line-height:1.1}
+ .actions .pill {padding-inline:11px}
+ .info dl {font-size:14px;gap:7px}
+ .chapter h3 {font-size:40px}
+ #cards span {font-size:27px}
+ #app .phone {max-width:204px}
+ #gallery {gap:16px}
+}
